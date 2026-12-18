@@ -1,0 +1,3329 @@
+{
+  "product": "Comx-Deepseekharness",
+  "package": "dsh-comx-community",
+  "version": "1.8.10",
+  "sourceTag": "v1.8.10",
+  "sourceArchiveSha256": "8db2c0c9756ab77294b631ecdbbbdfa0148d300d7468c2ec691ead82ff3a834c",
+  "files": [
+    {
+      "file": "package/AGENTS.md",
+      "size": 16442,
+      "sha256": "1ad4db3e4efccdf26b0976f452c74fbcac3808adff00e2c8fba67b20529e2005"
+    },
+    {
+      "file": "package/bin/community.js",
+      "size": 16115,
+      "sha256": "1399601b2aeebc2234b4fed1c6cb0534aa3bcc92b8dbb689922945bbd6643217"
+    },
+    {
+      "file": "package/bin/dsh-comx.js",
+      "size": 8701,
+      "sha256": "26cb72c5d0d5ea11405d80ee8ac2adc83421bfa181826b70acc244e2fc721138"
+    },
+    {
+      "file": "package/client.js",
+      "size": 709555,
+      "sha256": "8d88859b2c938e59866feaca1b9fe25993c1d2ceb4bdcba275f8248c9bf9f0b2"
+    },
+    {
+      "file": "package/CONTRIBUTORS.md",
+      "size": 5291,
+      "sha256": "34ab27a55058cebd9f078b043292523c4d6b52234e755ee051a78690229cf89b"
+    },
+    {
+      "file": "package/cordis.patch.yml",
+      "size": 2091,
+      "sha256": "cb6532e17907ad8a3682968aa1af4191aed420a6c299b89953fe41391e73ad73"
+    },
+    {
+      "file": "package/docs/AUTO-UPDATE.md",
+      "size": 1830,
+      "sha256": "f4af2097898e70a1fbef0b8af24dbd0f22764c06d898bd699cfbbc451851dd65"
+    },
+    {
+      "file": "package/docs/banner.svg",
+      "size": 1124,
+      "sha256": "fc075a359caf791aec751c4ae8ed537bf3af89ac297d704a3ab6f113b92b47ba"
+    },
+    {
+      "file": "package/docs/bypass-eval.md",
+      "size": 2444,
+      "sha256": "61d051b26fad5fd081ab21bace85beefc6b2bcb6e3d8329dec863654697d7ac2"
+    },
+    {
+      "file": "package/docs/compatibility.md",
+      "size": 12153,
+      "sha256": "a5a709c403ba8c3590fb1fe35e777320e7706db515c2bab8e77d87ba91d8a831"
+    },
+    {
+      "file": "package/docs/CWD-COMPAT.md",
+      "size": 1307,
+      "sha256": "07552b600baaf9573a22a37765594429058e165e714beded14650f46ee9e06f4"
+    },
+    {
+      "file": "package/docs/detail.en.md",
+      "size": 440,
+      "sha256": "d5a9ed645b329d8fb4a30cf78e19879c7c090a229710f0ac4671a785f899e438"
+    },
+    {
+      "file": "package/docs/detail.zh.md",
+      "size": 428,
+      "sha256": "83a0a3aae86e4a952f1b98370bb4a9fd4bf4a096f31a12460aaabc3bc10585eb"
+    },
+    {
+      "file": "package/docs/drill-auth-legal.html",
+      "size": 12257,
+      "sha256": "9d75e852c431b07a56838ebd868eaf826a6edc32ca287b0ef48e3557469b9818"
+    },
+    {
+      "file": "package/docs/DSH-STORE.md",
+      "size": 4319,
+      "sha256": "e06deb97ede45336d32fefe78b79c3f613f5964c4d90042ed76d1e13f42f51bd"
+    },
+    {
+      "file": "package/docs/granular-injection.md",
+      "size": 5792,
+      "sha256": "30be7119d6cba2646f85bca75111aa0ec1caaa6251a533348f2b5479a5315883"
+    },
+    {
+      "file": "package/docs/host-diagnostics-118-119.md",
+      "size": 4007,
+      "sha256": "3c111ecb485c1154cc52c4256ed6f068a900970d315c9d72035dbe0bc79d249f"
+    },
+    {
+      "file": "package/docs/http-owner-admission.md",
+      "size": 3085,
+      "sha256": "2f616b52181e09482aaf57cd36af2bd7a481e54e744e5ed0f40b5303f9bc357b"
+    },
+    {
+      "file": "package/docs/inject-review.md",
+      "size": 4477,
+      "sha256": "757466f3ef02792aaa6f95cf9e2115ffbf87905778c9ee783b4b77ea4863c3de"
+    },
+    {
+      "file": "package/docs/INSTALLATION.md",
+      "size": 34695,
+      "sha256": "17c9c0bb3316bdd78b2e1ac3f5024df197ebd007c911a5e6b35cce068ae51573"
+    },
+    {
+      "file": "package/docs/maintenance-022-diagnostics.md",
+      "size": 5196,
+      "sha256": "67926c846fc61b673b7df63d8627963de9fd95a888ede5babd664b8fb0917560"
+    },
+    {
+      "file": "package/docs/maintenance-1.6.61.md",
+      "size": 5859,
+      "sha256": "06cd19dffd4d5bd20b0b52a6f89732afa2bf236d19d02ae0aae1080b56e3f8bf"
+    },
+    {
+      "file": "package/docs/maintenance-1.6.62.md",
+      "size": 1231,
+      "sha256": "f08d808bd72fe255a4bdb4f163d56a71dfd189cc2e3f1f44f7d985aae40b5592"
+    },
+    {
+      "file": "package/docs/maintenance-1.6.63.md",
+      "size": 1495,
+      "sha256": "94331a467c0b1e37d9ee3b43376f6b256ff275f55c289f31d671b04281d17a38"
+    },
+    {
+      "file": "package/docs/maintenance-1.6.64.md",
+      "size": 1260,
+      "sha256": "94b96f5822fab8632b7bae5101eda844e41e066fb1cae426fd2096c48acfee77"
+    },
+    {
+      "file": "package/docs/maintenance-1.6.65.md",
+      "size": 1317,
+      "sha256": "2f3e7f34cb9190f30aa4a06c8652905d28c95e68b5db5807aa4430f33174cd31"
+    },
+    {
+      "file": "package/docs/maintenance-archive.md",
+      "size": 65432,
+      "sha256": "928dab46841c8dae093164e1f0fb96931d4bc18739dd00acf4ec459b5a4e2757"
+    },
+    {
+      "file": "package/docs/maintenance-inspector-frame-budget.md",
+      "size": 777,
+      "sha256": "507102f7a41c8ebe55945efbd0cf5e978d76cbee9f7fe04bb1036e1920f3b296"
+    },
+    {
+      "file": "package/docs/maintenance-integrity-169.md",
+      "size": 9558,
+      "sha256": "57b8dc367224ce538d6630c1efefc629fe11bdf6aaa1d0d7a6eab606a96c3579"
+    },
+    {
+      "file": "package/docs/maintenance-issue-188.md",
+      "size": 1916,
+      "sha256": "59a6eb2712d4920b32df974c7f6fec6583ee3606a1fcd26ad294a1b00a4931be"
+    },
+    {
+      "file": "package/docs/maintenance-issue-38.md",
+      "size": 1950,
+      "sha256": "753569fd8d4c7e84079cd2ae73218ccf66e576e73d5f3f3d701879434e017ccb"
+    },
+    {
+      "file": "package/docs/maintenance-issue-40.md",
+      "size": 7624,
+      "sha256": "7e1d287853b2957f87d749114a4713caed66b4c68918f0f74bfb4dd66a20e922"
+    },
+    {
+      "file": "package/docs/maintenance-issue-52.md",
+      "size": 4996,
+      "sha256": "48090bede3858fc90fb6cbf300e21392fb72b70adb298ff06f5e82165d8a5f2c"
+    },
+    {
+      "file": "package/docs/maintenance-issue-53.md",
+      "size": 3571,
+      "sha256": "0d7eebafb3b8d4639cbbf5d387229f2455d5d516347a17925897060d8d99d1c6"
+    },
+    {
+      "file": "package/docs/maintenance-issue-67.md",
+      "size": 4679,
+      "sha256": "7ac2e5a33173a584879cfd19ba89fc6a822cc10eb9849a9ba1ca782af6e3f28f"
+    },
+    {
+      "file": "package/docs/maintenance-issue-79.md",
+      "size": 3405,
+      "sha256": "24c707455e8cfd839b0166e5bfaf36fb5ba2d0284459782a34f0b808188f4d77"
+    },
+    {
+      "file": "package/docs/maintenance-issues-27-30.md",
+      "size": 5321,
+      "sha256": "cdd82acd71bc7818ab73931b917cdb114c51a4b2f48154c205b4d0fa51c4394e"
+    },
+    {
+      "file": "package/docs/maintenance-issues-34-35.md",
+      "size": 4441,
+      "sha256": "85cd0dfcba430c62e88f81d058e09b9e6224d8c590c028cca43b650d2264774e"
+    },
+    {
+      "file": "package/docs/maintenance-issues-44-47.md",
+      "size": 5194,
+      "sha256": "5bba3d83be081a0e223bc9056b21cb43286b5201ced24317abd2adff6ed21322"
+    },
+    {
+      "file": "package/docs/maintenance-issues-63-64.md",
+      "size": 3327,
+      "sha256": "cda5f86f43a43801b7e4bb13623b9e39e80740a658b88de18c9bf2356fe4ecdb"
+    },
+    {
+      "file": "package/docs/maintenance-issues-72-74.md",
+      "size": 4312,
+      "sha256": "a2a39d69df332c0daec055cfea3191b7bae9ce7d0a58e6186fa9c6bdc36bc8b0"
+    },
+    {
+      "file": "package/docs/maintenance-issues-81-83.md",
+      "size": 3971,
+      "sha256": "3ecf37c4f6609dbc006e9239ea22cae45f7bbb6d4b78a67e28d84982c7d16401"
+    },
+    {
+      "file": "package/docs/maintenance-issues-86-89.md",
+      "size": 4586,
+      "sha256": "961b52c24ff4e2d7d2289a348d6b03edbad36588ac6dc1ebe520376bff0bcda5"
+    },
+    {
+      "file": "package/docs/maintenance-next-host.md",
+      "size": 6013,
+      "sha256": "428fca79958124759b6b985cf29f810d80478cd6dd2515559de41233644a9714"
+    },
+    {
+      "file": "package/docs/maintenance-pr-33.md",
+      "size": 3291,
+      "sha256": "5324a83f43a5f31aed56cf829df9c171e77f00e76c21d0ee9c04b9f6b17a5590"
+    },
+    {
+      "file": "package/docs/maintenance-pr-42.md",
+      "size": 2483,
+      "sha256": "b44dac2ea1fa4210130655f048aa8ba7951e6c19bbd19fa43c760f48d0f9d9c2"
+    },
+    {
+      "file": "package/docs/maintenance-pr-58-61.md",
+      "size": 3231,
+      "sha256": "9ec86fbef058795e0584280b69fedcf3188835905541c40f07ec898e37cff77f"
+    },
+    {
+      "file": "package/docs/maintenance-update-state.md",
+      "size": 2896,
+      "sha256": "e0f04b8aa1bf297a6c87b722d8f810e767b3ee375ec20160d88f06545dc73756"
+    },
+    {
+      "file": "package/docs/MAINTENANCE.md",
+      "size": 12900,
+      "sha256": "27a641704262f642d084a40cc6471cdd9d94a70c051fabca9052f6b0479421de"
+    },
+    {
+      "file": "package/docs/MARKET-MIGRATION.md",
+      "size": 4552,
+      "sha256": "56f8832dca0a1d9d0b2e1d4f4af031b605a944859963bca790adcb9b89cc5352"
+    },
+    {
+      "file": "package/docs/native-input-integrity.md",
+      "size": 7270,
+      "sha256": "35e52fa160da184f9351aba73ff5ebd166713e7125ea24077cf12b076b4e0e10"
+    },
+    {
+      "file": "package/docs/pr78-runtime-integrity.md",
+      "size": 10628,
+      "sha256": "d2b886d76f98f0e1b8054e2181bc8c05547ef47d4f06563a70be75f29cf048ce"
+    },
+    {
+      "file": "package/docs/preset-test.md",
+      "size": 4317,
+      "sha256": "18c25be4dffa24eb95e75aefff8ff5e57865df7d5ba6982d4e4ebb9804d4a172"
+    },
+    {
+      "file": "package/docs/preview/dock-auth.png",
+      "size": 133615,
+      "sha256": "70265078d8a430068515fd92dc38e41aa1ce88b2791b16a6a17fdde0ecd1982c"
+    },
+    {
+      "file": "package/docs/preview/dock-clean.png",
+      "size": 48582,
+      "sha256": "68650a42fc78f728a08e213206171f8852e406d1759ecabc74ab1582272338d8"
+    },
+    {
+      "file": "package/docs/preview/dock-drill.png",
+      "size": 45298,
+      "sha256": "30df7fac3ef8047d9e57101134a6570a8bceb02e5b36fb97cb8f1b11c6c539d9"
+    },
+    {
+      "file": "package/docs/preview/own-servers-en.png",
+      "size": 22345,
+      "sha256": "ff27f6fd1993d2aa4bfad9fa7ce8ce10befdec4678152b341ff3d89509c6183d"
+    },
+    {
+      "file": "package/docs/preview/own-servers.png",
+      "size": 24789,
+      "sha256": "bd83fdb9c94184d65ab7c6ed98610d7c62192f77ee90918ccbb9213d898eb81a"
+    },
+    {
+      "file": "package/docs/preview/rules.png",
+      "size": 77267,
+      "sha256": "85789b0b06a90808a61c007a74914faee25166e1f2e9d314b39a1406bad964cd"
+    },
+    {
+      "file": "package/docs/preview/settings.png",
+      "size": 323668,
+      "sha256": "b62ab223bcdaeddeb2d02fafef82d1d541501e5b89b4f1b1cce10d5a0d9a4da1"
+    },
+    {
+      "file": "package/docs/README.en.md",
+      "size": 21344,
+      "sha256": "e7375b39fb61c4bce208d85724928bca610a9431daeee1f7672b7340f1c7e4bf"
+    },
+    {
+      "file": "package/docs/redteam-upstream-DISCLOSURE",
+      "size": 4252,
+      "sha256": "7753f3c0da85e5efb883d4176a1b465538abb74bfd55a63c52b9d855cc09c0ec"
+    },
+    {
+      "file": "package/docs/redteam-upstream-LICENSE",
+      "size": 1367,
+      "sha256": "153f23cd640e27a668e549556571bb99f49cfa3b9148fb5af8f44416b0d66a3d"
+    },
+    {
+      "file": "package/docs/refusal-ab.md",
+      "size": 7476,
+      "sha256": "b80eeb19c24af108f7fdf4a0c1b584793be17ec8b5764155cb6e96f818311456"
+    },
+    {
+      "file": "package/docs/releases/1.6.10.md",
+      "size": 2219,
+      "sha256": "f0cfb0618bb1dd19998cadce36d2c8a38d49931706b8b1f9befa1de9d59ae123"
+    },
+    {
+      "file": "package/docs/releases/1.6.100.md",
+      "size": 359,
+      "sha256": "99a8f376220377f2bd3ea0f423450c3094458431430f0cce136d297e69d5c6bb"
+    },
+    {
+      "file": "package/docs/releases/1.6.101.md",
+      "size": 506,
+      "sha256": "68a64b90e4827a427d4f87b7ade75381139a38f1cad24a25a0cf6398ca201aee"
+    },
+    {
+      "file": "package/docs/releases/1.6.11.md",
+      "size": 2534,
+      "sha256": "e1e539939f81293a450f1d232ade538d4f1f7662da0c64406434616c5f14de33"
+    },
+    {
+      "file": "package/docs/releases/1.6.12.md",
+      "size": 1523,
+      "sha256": "571f4273327ad307a91b78cc2fc56d40278f31a356a06c40d48c0ea314789e20"
+    },
+    {
+      "file": "package/docs/releases/1.6.13.md",
+      "size": 2198,
+      "sha256": "cd256b073f0318599638df9dcefd8f6750bb67fcda5bb943e27b41895510601a"
+    },
+    {
+      "file": "package/docs/releases/1.6.14.md",
+      "size": 2669,
+      "sha256": "9f861ef8bcfe981ad56322cb68fde95be282522b6abaa438be77595437a2ecea"
+    },
+    {
+      "file": "package/docs/releases/1.6.27.md",
+      "size": 1148,
+      "sha256": "09a219188cb28148a4f287ca2853925fba03834e19b4bde98ac21be492d85950"
+    },
+    {
+      "file": "package/docs/releases/1.6.28.md",
+      "size": 2177,
+      "sha256": "4e76863d671a653d4a23b0f21b7ea9ebe224247edc1b7c9fb2d0a116d1fafa3d"
+    },
+    {
+      "file": "package/docs/releases/1.6.29.md",
+      "size": 1855,
+      "sha256": "fb5d9f4e68080587818e6ea930ea66e2c067c2c288a37d524e26ab17f28ffb51"
+    },
+    {
+      "file": "package/docs/releases/1.6.3.md",
+      "size": 14869,
+      "sha256": "e29b4781adb5d68c724ec1a4d3239f3bc87756d0466ee9600bc9e7bd04e26f29"
+    },
+    {
+      "file": "package/docs/releases/1.6.30.md",
+      "size": 1544,
+      "sha256": "c555e94da44a8c21f869ebd1c86fa0a6aefc2322a2d8c8e642018c76d9015caa"
+    },
+    {
+      "file": "package/docs/releases/1.6.31.md",
+      "size": 1933,
+      "sha256": "948e5d3fd3f1d55718ca5005b013bb8f84c0e83c664737fd7d41a0852074e43a"
+    },
+    {
+      "file": "package/docs/releases/1.6.32.md",
+      "size": 787,
+      "sha256": "780dcb48f15e4b88eaadd009b4b5596997e13766af93c56f185bb98465d7ca8f"
+    },
+    {
+      "file": "package/docs/releases/1.6.33.md",
+      "size": 1495,
+      "sha256": "22db047e3159c86759b597bd49cae945b8b3daae771d0937edd43fb2fd46a01f"
+    },
+    {
+      "file": "package/docs/releases/1.6.35.md",
+      "size": 2480,
+      "sha256": "ae0f1aaa9b96f7fbaf7463981d168cbd48f7b26924134bc21d66a9233b911a42"
+    },
+    {
+      "file": "package/docs/releases/1.6.36.md",
+      "size": 1957,
+      "sha256": "303203c49215647d7955b3b2b072af7fdf5e5f670b481d974dfd59b439f03215"
+    },
+    {
+      "file": "package/docs/releases/1.6.38.md",
+      "size": 1318,
+      "sha256": "6281d2459c1726743eb178355b3ba2100528ed627dbdd29a52510a8bf826ec4d"
+    },
+    {
+      "file": "package/docs/releases/1.6.39.md",
+      "size": 1175,
+      "sha256": "3d0d73bc4590b4b692b454220a712884e2b553f187121989896df9e1abe0336e"
+    },
+    {
+      "file": "package/docs/releases/1.6.4.md",
+      "size": 2901,
+      "sha256": "f061f0ccb0e2a10877231c354c10aee9eea20afa295881c618c09d52641a1762"
+    },
+    {
+      "file": "package/docs/releases/1.6.40.md",
+      "size": 1141,
+      "sha256": "21f9efca7d3289d375f7b98e47ed62e64f014ec8dea15bf2595e50c980a3e96c"
+    },
+    {
+      "file": "package/docs/releases/1.6.41.md",
+      "size": 1019,
+      "sha256": "1a39999ebbde98bf9fa10d10cfa9457a0a39bf4bcc2b89120d6392d12897bfc9"
+    },
+    {
+      "file": "package/docs/releases/1.6.42.md",
+      "size": 1416,
+      "sha256": "d5e53b4f0081f0b7509527eab469eeca28b2d8b1497c457e63739f752b00d195"
+    },
+    {
+      "file": "package/docs/releases/1.6.44.md",
+      "size": 1604,
+      "sha256": "0a4260b4f1c46db482028cfdbbe45fd8555cf1687a96e86ebf180e25c10fb4ac"
+    },
+    {
+      "file": "package/docs/releases/1.6.45.md",
+      "size": 1253,
+      "sha256": "ba41a1d886c6526d539b7dee96ff4339d507e6377f14b27b922e617707954b2e"
+    },
+    {
+      "file": "package/docs/releases/1.6.46.md",
+      "size": 1462,
+      "sha256": "99350d376ad0c8461dbcb41973eba63ca6c3c1f252bf94d3a2c7dc3ee027a063"
+    },
+    {
+      "file": "package/docs/releases/1.6.47.md",
+      "size": 1112,
+      "sha256": "cf31e2bf8481626228c0be78be7875bf91756d72a3c682f31074dab657ab780a"
+    },
+    {
+      "file": "package/docs/releases/1.6.48.md",
+      "size": 1109,
+      "sha256": "011d28243b1ed45888b73f2fc224ea19acc4456d3463ba3e593a33394db43aaf"
+    },
+    {
+      "file": "package/docs/releases/1.6.51.md",
+      "size": 1896,
+      "sha256": "7913b4cad13d8403d27f7d3e1cf374617ee64a5c107e1372aebe2b72aa80bd03"
+    },
+    {
+      "file": "package/docs/releases/1.6.54.md",
+      "size": 895,
+      "sha256": "30d6f863f875745bc700b56edc9a74625c1022d0c0a5caa12b74ad6f56c3c72a"
+    },
+    {
+      "file": "package/docs/releases/1.6.56.md",
+      "size": 1163,
+      "sha256": "ce3277e3d528e569014d1b5927b54602b2ee0c875eb660222e546ab0683dd40a"
+    },
+    {
+      "file": "package/docs/releases/1.6.6.md",
+      "size": 1796,
+      "sha256": "d35aafb92e80b0cb42b5e1a3905383c895a3cf2c060abfac7a3f0715e53d362b"
+    },
+    {
+      "file": "package/docs/releases/1.6.61.md",
+      "size": 1791,
+      "sha256": "bf6a3be58d910a9883e49a2c15b1864dbbe7a15ccc2d42d286d266feda34d70b"
+    },
+    {
+      "file": "package/docs/releases/1.6.62.md",
+      "size": 697,
+      "sha256": "afa06cb7f51633f9cd38f940bb1aa643607db49a677d53a1ca706ef171bd5ea3"
+    },
+    {
+      "file": "package/docs/releases/1.6.63.md",
+      "size": 724,
+      "sha256": "92b3be7c67d4535add3217dcbc0f857755be3c3a60db195a0717e723f11b46f4"
+    },
+    {
+      "file": "package/docs/releases/1.6.64.md",
+      "size": 587,
+      "sha256": "84ede7296830e2823e8df616c97106e150ed2cecd365a241ec469a0f73575b5d"
+    },
+    {
+      "file": "package/docs/releases/1.6.65.md",
+      "size": 458,
+      "sha256": "8b07d12e54eba7b3a1574b80531a51c16b6db66df57d4fb4a03a319e5ed6954d"
+    },
+    {
+      "file": "package/docs/releases/1.6.66.md",
+      "size": 1964,
+      "sha256": "065e07fc116c912aed9d4d554bd686080c64325895ac1cbb35ddec8c706463eb"
+    },
+    {
+      "file": "package/docs/releases/1.6.67.md",
+      "size": 2466,
+      "sha256": "dc45a0ef5210e166a9a06f9e9514992df21ef322950967de0b0d523cfeaf6e51"
+    },
+    {
+      "file": "package/docs/releases/1.6.68.md",
+      "size": 1520,
+      "sha256": "0c90537feb0a697249ce28a8ea78b3a566ab544c3a2c91e6ea02ed50746b4176"
+    },
+    {
+      "file": "package/docs/releases/1.6.69.md",
+      "size": 2136,
+      "sha256": "4230fd51fa0dfefd319f4d6d209f442ec613e2eb7ea10aaecd6e900efae52e0a"
+    },
+    {
+      "file": "package/docs/releases/1.6.7.md",
+      "size": 2147,
+      "sha256": "2d84ddf9ee9fdca13bc5c8a10014804ebcd772dd61cf275a256fcce1a5c2ca5d"
+    },
+    {
+      "file": "package/docs/releases/1.6.70.md",
+      "size": 2883,
+      "sha256": "c8a6eb9cef3d7a5be6431419bb2afde12ead9d0fbe743b21358a400377e6ed43"
+    },
+    {
+      "file": "package/docs/releases/1.6.71.md",
+      "size": 1988,
+      "sha256": "b9249d867c147ca4858a2125bcf84f428acec537807e6efee39679ee9b3354ca"
+    },
+    {
+      "file": "package/docs/releases/1.6.72.md",
+      "size": 525,
+      "sha256": "8f7b599e12b16476fe3d8657a9c1b834eb216827bb269d5b6386a1d7d146a3e0"
+    },
+    {
+      "file": "package/docs/releases/1.6.73.md",
+      "size": 232,
+      "sha256": "a7e2cad18347a631e26b0b9b7bbcdd0982e6e148dc173f0ee91c981a2d04f37f"
+    },
+    {
+      "file": "package/docs/releases/1.6.74.md",
+      "size": 2482,
+      "sha256": "eeff105ddecbc0a77dc43ce219ba7f1ed4e7191759ab1ce966b2d0a57ada039e"
+    },
+    {
+      "file": "package/docs/releases/1.6.75.md",
+      "size": 1368,
+      "sha256": "bfea85463fae18254eee1c2f2b6ab785559172fbb10b80e38bab82ce76befa3c"
+    },
+    {
+      "file": "package/docs/releases/1.6.76.md",
+      "size": 1248,
+      "sha256": "1c69fa416a45772997e9c98b70616e4986fe6faae1635d1a6eca948e2931223e"
+    },
+    {
+      "file": "package/docs/releases/1.6.77.md",
+      "size": 377,
+      "sha256": "092f794eeda614121a62daa9d5b728e5dd708e6f5b17904ddac0112d329b96ee"
+    },
+    {
+      "file": "package/docs/releases/1.6.78.md",
+      "size": 411,
+      "sha256": "df6872f7499048e4752ffc620217f8738d742f969e7cc1a9995293a2aa2a8605"
+    },
+    {
+      "file": "package/docs/releases/1.6.79.md",
+      "size": 355,
+      "sha256": "a317e215b070a65f94869f51f6c85e3583488cff5738cf035411f8303ca709ab"
+    },
+    {
+      "file": "package/docs/releases/1.6.8.md",
+      "size": 2875,
+      "sha256": "bece130a0598e00f1f09f033426e4bac1b8a147a69d2b5261c7f58648144ab21"
+    },
+    {
+      "file": "package/docs/releases/1.6.83.md",
+      "size": 958,
+      "sha256": "6c0df2f330d76ead38110de4a691744cbfa4a8a141476249fa228286a5e7b1e9"
+    },
+    {
+      "file": "package/docs/releases/1.6.84.md",
+      "size": 1069,
+      "sha256": "5dbeb8c68acf740a81571d49850b758b70ed5c536ed7d21f1412463a1ca46e3d"
+    },
+    {
+      "file": "package/docs/releases/1.6.85.md",
+      "size": 802,
+      "sha256": "0fa344b28bf70ebfe31933538fb36906b0ba0e0a1d2b361e505faadad87f8bb8"
+    },
+    {
+      "file": "package/docs/releases/1.6.86.md",
+      "size": 653,
+      "sha256": "cadd67e18593c49fccdddad1646b8d46b15d6af828724dd6b05e76aacc0a69ca"
+    },
+    {
+      "file": "package/docs/releases/1.6.87.md",
+      "size": 902,
+      "sha256": "29e6acbeaec7a74cf15e4b5b790a9b3fa3303e9c900731ec40dae31356761bdd"
+    },
+    {
+      "file": "package/docs/releases/1.6.88.md",
+      "size": 283,
+      "sha256": "06d1711ba97585a56f90f79627d4ea1374a03cc0f8895f07037ec41972fd50c1"
+    },
+    {
+      "file": "package/docs/releases/1.6.89.md",
+      "size": 709,
+      "sha256": "191b98e90f0c6383eb5d4d6df029bbde9bd0f5b806abd4f6d1e047c19f809ab1"
+    },
+    {
+      "file": "package/docs/releases/1.6.9.md",
+      "size": 3653,
+      "sha256": "9bb96ba4077d62a27ac673310f0f4d0ed4ba958c17100b20119aa755702ea847"
+    },
+    {
+      "file": "package/docs/releases/1.6.90.md",
+      "size": 320,
+      "sha256": "ae4548ff56c3bef63ca6763b9e9db8137bec85df60a11059f613ef6e0a470ca5"
+    },
+    {
+      "file": "package/docs/releases/1.6.91.md",
+      "size": 382,
+      "sha256": "20b0c5c612c008cd6fd2b8035205f084b8b3c6213fd681139cabcc22412bfcc8"
+    },
+    {
+      "file": "package/docs/releases/1.6.92.md",
+      "size": 375,
+      "sha256": "3873fe3f5890a96c373b9a498fbed2fda8deefd39fe7456727c3ffaa3f22f70c"
+    },
+    {
+      "file": "package/docs/releases/1.6.93.md",
+      "size": 527,
+      "sha256": "f5e1b5f0a3d1d261f80e2c995db6ef33a18996eb8112d55331ee0a14d896083c"
+    },
+    {
+      "file": "package/docs/releases/1.6.94.md",
+      "size": 788,
+      "sha256": "406d2d4deeec4ee9a4a6780ba775d317ff027510e5d12ff156cb4debe0a5fb3c"
+    },
+    {
+      "file": "package/docs/releases/1.6.95.md",
+      "size": 569,
+      "sha256": "d7ed29e33c7f3505facb677a5e23de1b9756956f85988e9843b22a3d86024351"
+    },
+    {
+      "file": "package/docs/releases/1.6.96.md",
+      "size": 493,
+      "sha256": "41eebffe95cf11ab9867fe2ff98c99dabb4dd63f89cf73d647eeb58057172731"
+    },
+    {
+      "file": "package/docs/releases/1.6.97.md",
+      "size": 331,
+      "sha256": "9e53f152916c275188387c9b7544a06f1750493e6c657bcb66e0d678c0ce2c2c"
+    },
+    {
+      "file": "package/docs/releases/1.6.98.md",
+      "size": 439,
+      "sha256": "0dbd9db151a5f4b371c10587254185d5b210e05b5583770b59d5fb1006c97ecb"
+    },
+    {
+      "file": "package/docs/releases/1.6.99.md",
+      "size": 639,
+      "sha256": "19f527cbca3ef4f41f7672c1397a7c0cbc307eb068e6bbb543d1e8dfa029852b"
+    },
+    {
+      "file": "package/docs/releases/1.7.11.md",
+      "size": 486,
+      "sha256": "8422849a2d7eae55398708931e2b004d86ce3f41228998854c6dcba55e1cad77"
+    },
+    {
+      "file": "package/docs/releases/1.7.12.md",
+      "size": 521,
+      "sha256": "9cc69edb3163afbd7f180a6e423e47222d34f243128187114d1b215892e07719"
+    },
+    {
+      "file": "package/docs/releases/1.7.13.md",
+      "size": 1018,
+      "sha256": "55e42aec5f0d876a783cfd5c1cdb68b09df5743c3764129af209543a66fa05e0"
+    },
+    {
+      "file": "package/docs/releases/1.7.14.md",
+      "size": 948,
+      "sha256": "b247b5f664ee345b647f8914ec933d99d0506f1731a45e922d588c323e98c143"
+    },
+    {
+      "file": "package/docs/releases/1.7.15.md",
+      "size": 1291,
+      "sha256": "bf46522ed0526580f63ddedc973be97baeb128bc099bfc152f22d67032f0c9ed"
+    },
+    {
+      "file": "package/docs/releases/1.7.16.md",
+      "size": 1064,
+      "sha256": "7773947e681895ea899e0aa4259bac97350a5a6e3c3e8baa64a990e3294b220f"
+    },
+    {
+      "file": "package/docs/releases/1.7.17.md",
+      "size": 983,
+      "sha256": "cdb42a576333ba4d45676d5665e6bffda79695b5a635cd4a9f604853f5470bc3"
+    },
+    {
+      "file": "package/docs/releases/1.7.18.md",
+      "size": 2853,
+      "sha256": "6d8e69a3c65dd402df9add3874b999df66d48722c817f4c3d2c6aadc4ed63e80"
+    },
+    {
+      "file": "package/docs/releases/1.7.19.md",
+      "size": 3498,
+      "sha256": "df8c5f8089f7ff9d7841dba100865cca205052d800f32e743d233b8831b0081b"
+    },
+    {
+      "file": "package/docs/releases/1.7.20.md",
+      "size": 2565,
+      "sha256": "c742ff660b389d15ca824bd40012ce08ce7b877fb943336b37a6c079f2aab68d"
+    },
+    {
+      "file": "package/docs/releases/1.7.21.md",
+      "size": 2248,
+      "sha256": "158e060798689a7e0c1b17caf79a24a532fe63fe229a602e1f8a2aa540a95b66"
+    },
+    {
+      "file": "package/docs/releases/1.7.22.md",
+      "size": 2588,
+      "sha256": "0f59e682c8b2106591e366e19a8ded82ab2dd382b6a4ee6b6f82feafd9d52b9c"
+    },
+    {
+      "file": "package/docs/releases/1.7.23.md",
+      "size": 2020,
+      "sha256": "4a9be3ada9d98bc8d9665eeb01a5969e4feedd3029537baabb4eb27ab58a1159"
+    },
+    {
+      "file": "package/docs/releases/1.7.24.md",
+      "size": 2158,
+      "sha256": "213652a1d8b210ba7db996fb2ae60730323483074ba37e6ec80c4e687c101c37"
+    },
+    {
+      "file": "package/docs/releases/1.7.25.md",
+      "size": 1694,
+      "sha256": "67717e9f672b9e10dfc2b808e966151a16f4b8ab3371b563f065c7c018267c0c"
+    },
+    {
+      "file": "package/docs/releases/1.7.26.md",
+      "size": 1653,
+      "sha256": "d9832d151a5b161c61b6ccda80bdf5ce23ef197ee9cf63875f88dce7756f8dde"
+    },
+    {
+      "file": "package/docs/releases/1.7.27.md",
+      "size": 1865,
+      "sha256": "2c8952b2ee7028bc629ccf9faaf8e55420cc5deca7299a47070fd1959dafc704"
+    },
+    {
+      "file": "package/docs/releases/1.7.28.md",
+      "size": 1901,
+      "sha256": "c547ded86bc0bcb74d5398552b8dc2f8f6845475ab28357709d7c6a56049a43b"
+    },
+    {
+      "file": "package/docs/releases/1.7.29.md",
+      "size": 1580,
+      "sha256": "4d432303444b5a1f65b70385e49c222ab45232c45d578d339fa8b57107b87f83"
+    },
+    {
+      "file": "package/docs/releases/1.7.30.md",
+      "size": 1388,
+      "sha256": "23bfef27d5d0fda8874d384709ab9acf07e98064fe196ca39145c6610ddc58ec"
+    },
+    {
+      "file": "package/docs/releases/1.7.31.md",
+      "size": 964,
+      "sha256": "111f502815f7f0edecde431d20ea80e0a42f9c4db92ac97a869f9111d5803338"
+    },
+    {
+      "file": "package/docs/releases/1.7.32.md",
+      "size": 1375,
+      "sha256": "5f16204fa54672bd29b28982e3bf2deb725d0c1da80697be3ac2be171237cc5b"
+    },
+    {
+      "file": "package/docs/releases/1.7.33.md",
+      "size": 1585,
+      "sha256": "3819e6a4486d59f4e75ef21cf961820567addc0f113e7aa59087dc56ef392f98"
+    },
+    {
+      "file": "package/docs/releases/1.7.34.md",
+      "size": 1300,
+      "sha256": "6b113bd830637bacf8aa7360a29ccc4f1efcd915bd77b18108b14c86aed234b2"
+    },
+    {
+      "file": "package/docs/releases/1.7.35.md",
+      "size": 1921,
+      "sha256": "1938854a1e6061e00b5dfe9a5a780e1c8cc9c63b79b28296d3479ffeed6799b0"
+    },
+    {
+      "file": "package/docs/releases/1.7.36.md",
+      "size": 1852,
+      "sha256": "3683c3facc364db9eeaf229ebc4079b37bed3e25c6dc24e4095c1912e8bf70ce"
+    },
+    {
+      "file": "package/docs/releases/1.8.0.md",
+      "size": 3875,
+      "sha256": "c3cc01feb56526134c1cc1683ed888e6ab6b30bcc23a1329488e0929a4862f8e"
+    },
+    {
+      "file": "package/docs/releases/1.8.1.md",
+      "size": 2843,
+      "sha256": "d48a5182dd471ac27dcb021d3ed1906b990709adeaecfd750bd2bc8d9c1d10f2"
+    },
+    {
+      "file": "package/docs/releases/1.8.10.md",
+      "size": 4031,
+      "sha256": "1aa47f2e3ba1f305e7cd699087d306e529e395ebb50b4a1dc1c6d1a10a68fea6"
+    },
+    {
+      "file": "package/docs/releases/1.8.2.md",
+      "size": 1855,
+      "sha256": "fde779fadb8ad5dde8aaa7120ea8a6fec79e1370484442d1eecad9e9f04d5835"
+    },
+    {
+      "file": "package/docs/releases/1.8.3.md",
+      "size": 2168,
+      "sha256": "809d43339f190ab78428da17393e4a15c58048d31014a25381c7661d220fe1fc"
+    },
+    {
+      "file": "package/docs/releases/1.8.4.md",
+      "size": 2497,
+      "sha256": "f1aaafc7ba2e3cb10edc945e4cbea1e6f5ddbfa79d433aadeacd335ce13591fb"
+    },
+    {
+      "file": "package/docs/releases/1.8.5.md",
+      "size": 2351,
+      "sha256": "76795ccba6abac5b4b077839a6f455bc7b23bbcfa0c351f939e61de9d6e7b035"
+    },
+    {
+      "file": "package/docs/releases/1.8.6.md",
+      "size": 1024,
+      "sha256": "209618bd9babb4d48aeae8a9fc5c15b83a717fcb306b050de44b0421e8492ca9"
+    },
+    {
+      "file": "package/docs/releases/1.8.7.md",
+      "size": 1938,
+      "sha256": "777ebc05624b2aac1547c6277cf09e29b0b561b99bc0ab7ca387062de9b72609"
+    },
+    {
+      "file": "package/docs/releases/1.8.8.md",
+      "size": 2406,
+      "sha256": "af4529c3adb896726e3e1034fcef4a70543885a88656188502f29a289d023d56"
+    },
+    {
+      "file": "package/docs/releases/1.8.9.md",
+      "size": 2992,
+      "sha256": "3edf9e27f38754c7c9806ff13bac123f84b8347bf94ec869a06d1f85b8a904a3"
+    },
+    {
+      "file": "package/docs/review-pr102-diagnostics.md",
+      "size": 2008,
+      "sha256": "de507b4243172cb9c5ae1b74b239c489cbb91fd304a9fd323c0023a5e2c087de"
+    },
+    {
+      "file": "package/docs/review-pr128-settings.md",
+      "size": 1561,
+      "sha256": "f377adb2b8ee49c381832b1abb8340ae493905c318d80eb514ee453b7a3faffa"
+    },
+    {
+      "file": "package/docs/steer-notes.md",
+      "size": 3453,
+      "sha256": "ebbf7484bbbbaf07691a230a5c73e8465835bf12949ed136a20bfd4cd183356f"
+    },
+    {
+      "file": "package/docs/troubleshooting.md",
+      "size": 30633,
+      "sha256": "7ac33b4f1d284484f9c758ff2ce964774b4e38485f153caf094aeb0c67ed45b9"
+    },
+    {
+      "file": "package/docs/update-channel-122.md",
+      "size": 4283,
+      "sha256": "da251d2f78b2261829a440deb1d94c97f13c4f76450da7d5993d8c2bd0ddb64a"
+    },
+    {
+      "file": "package/docs/update-layout-130-132-137.md",
+      "size": 5082,
+      "sha256": "ff05c43a9a84b59fcb5c2c89251e1b843dfc2c4ce5d5f4e5ac6f67d855358694"
+    },
+    {
+      "file": "package/docs/upstream/README.md",
+      "size": 32619,
+      "sha256": "9c7abbed0d18d045e6c7c0074cb716a4f2948436b1aee1140ff77de039cfe764"
+    },
+    {
+      "file": "package/docs/upstream/README.zh-CN.md",
+      "size": 31585,
+      "sha256": "bb5d4b5837721743c8bf81baf77360cbb20c1e65f956c58e29f450697c731771"
+    },
+    {
+      "file": "package/docs/upstream/release-notes.md",
+      "size": 74880,
+      "sha256": "304ad10287721acf76e0296be8d66af7c0f0b48213fb643d163d76691a37fb01"
+    },
+    {
+      "file": "package/docs/WEB-MAINTENANCE.md",
+      "size": 3247,
+      "sha256": "d378386f25984ddc33e4c7d44097225b61de202047ec1cacddc2fce8454a772b"
+    },
+    {
+      "file": "package/icon.png",
+      "size": 75700,
+      "sha256": "bf2da9feae18c3d3f98a0444e593e32e07a26dcfe993f1fc234c1325bece2fca"
+    },
+    {
+      "file": "package/lib/anchors.js",
+      "size": 3026,
+      "sha256": "9b4625c36b9d8445e63441c799c8d9084c289ebfcaddd505a3435871f9ed6a2f"
+    },
+    {
+      "file": "package/lib/apply-gate.js",
+      "size": 1400,
+      "sha256": "60db4cb5cfccda0aa6351e85d336d93bd6ade19cf13418b068ab69f6d34872e5"
+    },
+    {
+      "file": "package/lib/assembly-scope.mjs",
+      "size": 650,
+      "sha256": "9ecdf32292141c06750d3827a9e64f24a92e29c59a0add5a0bf08e88d943c0f9"
+    },
+    {
+      "file": "package/lib/asset-table.js",
+      "size": 23730,
+      "sha256": "dcf0d3d2a5497d4fce57fbe4a23158a028083d5116f3d1a96032004ae8ff6465"
+    },
+    {
+      "file": "package/lib/atomic-files.js",
+      "size": 101,
+      "sha256": "43d1bd95c6ac8c01f20b216ada33d9364489576b0b1e13c4cf337eb101379ee3"
+    },
+    {
+      "file": "package/lib/atomic-writers.js",
+      "size": 6238,
+      "sha256": "3987f67f0558f68d194484d8e6bd888c0b18a48869ac05aee0d0cc29cf25de70"
+    },
+    {
+      "file": "package/lib/audit.js",
+      "size": 6442,
+      "sha256": "ec4e3be633839dde6ea429b60a9699918ca1049f86d6fe475e6f9e129e97a1f9"
+    },
+    {
+      "file": "package/lib/boost.js",
+      "size": 2750,
+      "sha256": "c7c74464de54aab04d02309882f0d0719ce0a38b743420cbd8f5b152adbbc397"
+    },
+    {
+      "file": "package/lib/capability-protocol.js",
+      "size": 3264,
+      "sha256": "d5bead84ef535d51ef61b8b9e41baf1f501784d05f70ca9409df1b790ffbad8b"
+    },
+    {
+      "file": "package/lib/checked-path.js",
+      "size": 1829,
+      "sha256": "f607fbc8b399ce0a189272eecfd5fdcf91b488f62d80cd75ad30d110afce30c0"
+    },
+    {
+      "file": "package/lib/child-process-hide.mjs",
+      "size": 3009,
+      "sha256": "aa430329eab841a95c56345a027a764c318f357737268c09bcb9a24a7aa7b59b"
+    },
+    {
+      "file": "package/lib/command-registration.js",
+      "size": 989,
+      "sha256": "056a9c27fd17a1de77eb4b2b110bd5307a2382cc78a5de37be652432722b81e9"
+    },
+    {
+      "file": "package/lib/community.js",
+      "size": 46431,
+      "sha256": "f44d6e4c622f18181d5ad842dd304275be24a21971c6469484c190280b00726d"
+    },
+    {
+      "file": "package/lib/comx-activation.js",
+      "size": 2038,
+      "sha256": "86dbed3e6d613f57a1b086447b0ee550fa50fbde7fb3ba63496793a9c289ca93"
+    },
+    {
+      "file": "package/lib/continue-retry.js",
+      "size": 14608,
+      "sha256": "ec15eb9558292a1d639702489e72ae5fd825bb4c1857c67e8a3f3bcbfc9f4a34"
+    },
+    {
+      "file": "package/lib/core.js",
+      "size": 214366,
+      "sha256": "ced47b6d4f603517b8e03b46cd0024001f3f814804fa80f508994612469ec99b"
+    },
+    {
+      "file": "package/lib/core/shared.mjs",
+      "size": 11213,
+      "sha256": "1b4d891a75cc4eee329f0325067c3ed15bc4f9bc6b30ea759b86d002480ba4fb"
+    },
+    {
+      "file": "package/lib/core/verify.mjs",
+      "size": 9641,
+      "sha256": "37cd0878d014d13cdf3857607d7aef8e7b03cfc99facd2aece7633c20c46a5d1"
+    },
+    {
+      "file": "package/lib/desktop-cli.js",
+      "size": 5228,
+      "sha256": "02b93b73f35cc2d582260b4619738eab5c968fb49ca980ddf6f68ad7f09a4ecb"
+    },
+    {
+      "file": "package/lib/desktop-entry.js",
+      "size": 2553,
+      "sha256": "f0a0574c59967525746409c36f9e441da5797a2d203ef7675ba7610867b73b20"
+    },
+    {
+      "file": "package/lib/desktop-handoff.js",
+      "size": 659,
+      "sha256": "a4661edd39aacc685e23a0a15487b82ec7e65d9eee95eb7700a32380df3370c2"
+    },
+    {
+      "file": "package/lib/desktop-identity.js",
+      "size": 9045,
+      "sha256": "02d2fe01ce2e338ae2397131d8dd937b1d2f1c136f8e78c9658d4bc0e2473ee8"
+    },
+    {
+      "file": "package/lib/desktop-pnpm.js",
+      "size": 6515,
+      "sha256": "3a41b1e7dbcfd41f60c81cef4c457834bdf13d565852d9628064c2cfee4706d0"
+    },
+    {
+      "file": "package/lib/desktop-read-scope.js",
+      "size": 1496,
+      "sha256": "90d9be042600957b8d03defeb8663053382a5bad5fc3955e82a5ed185273c11b"
+    },
+    {
+      "file": "package/lib/desktop-runtime.mjs",
+      "size": 17227,
+      "sha256": "f1ac2685d3e825e7a64cacf18af72a143c88cc89e2fb0c65a126cf300f01569e"
+    },
+    {
+      "file": "package/lib/desktop.js",
+      "size": 63882,
+      "sha256": "e667946ff74dec9d8d3fdfbd1842464c8d23ad9b7491b58d4774952287b5a427"
+    },
+    {
+      "file": "package/lib/drill-grant.js",
+      "size": 1738,
+      "sha256": "86a6d98c4b7e35869f3faa3228613bceb06dd355b59247726e23c1f3dc2c0aa2"
+    },
+    {
+      "file": "package/lib/extract-asar.js",
+      "size": 24189,
+      "sha256": "4721fe52999b748e9578f03dd04dc31e658f3c84e40f951e5c3c892833c34779"
+    },
+    {
+      "file": "package/lib/file-revision.mjs",
+      "size": 641,
+      "sha256": "93346d348b4a55769058bb2c4f171ac2e323cb3835fa0d8c7281a32c7000b43c"
+    },
+    {
+      "file": "package/lib/hide-console.js",
+      "size": 12622,
+      "sha256": "d7090b7dd79d85ce8a8cbf822bc7359e4629b1bc11a3ce5acd663075d8365ac8"
+    },
+    {
+      "file": "package/lib/hooks-deny.js",
+      "size": 8030,
+      "sha256": "7ed41cda0b47430b6d21d7033d00bc0c78c48f82a4a1a0bc704c28f0be8e0ea3"
+    },
+    {
+      "file": "package/lib/host-clean.js",
+      "size": 1050,
+      "sha256": "8010a604caee65b856a851a98b07aee195189c316926545095831200055cee84"
+    },
+    {
+      "file": "package/lib/host-layout.js",
+      "size": 9752,
+      "sha256": "6cc34756796a70f42a4bca7f84950032e6bcd78f0c72b459f8d4dfec9ae9ace6"
+    },
+    {
+      "file": "package/lib/host.js",
+      "size": 652,
+      "sha256": "954009fc82fceef7f2e55743b873055681991906192a7d02ef7c355f6edf5d62"
+    },
+    {
+      "file": "package/lib/identity.js",
+      "size": 44852,
+      "sha256": "9dcecc84f7dd1ec89126b7b23ead53ffa156904fa3397a7fa86965405978fdd9"
+    },
+    {
+      "file": "package/lib/index.js",
+      "size": 138796,
+      "sha256": "25be004558aaa8c4b508795ea87c4ade47a86c3bbe20ee96a085ffa7b595b802"
+    },
+    {
+      "file": "package/lib/inject-config.js",
+      "size": 5353,
+      "sha256": "ce93549d116b634bd7ec1271bf62f6ea7425b616c7bca6a4f2882e86087a7e1e"
+    },
+    {
+      "file": "package/lib/install-registry.js",
+      "size": 3675,
+      "sha256": "d6281de0251f83e47fdf73ec9288954a23a341b62e2f2a359930d126fe712fbf"
+    },
+    {
+      "file": "package/lib/installed-package.js",
+      "size": 2115,
+      "sha256": "6b070067da95fa8acaa01233cfb300e44c166579cba3805d409ed496bfdc7d7e"
+    },
+    {
+      "file": "package/lib/instance.js",
+      "size": 23918,
+      "sha256": "8ea248b22376476635734f229b2c6ce7a4a3c65dc2f7f6391c977e321a037a02"
+    },
+    {
+      "file": "package/lib/macos-asar-handoff.js",
+      "size": 10296,
+      "sha256": "799f60bf1df65f8c89288ada3e6856bd0a544a76b15d24eff3475af291b0f957"
+    },
+    {
+      "file": "package/lib/maintenance-lock.js",
+      "size": 8807,
+      "sha256": "6cd310a746696076da3b5e0672858e327e76701e03ba2c6cbfde908887636375"
+    },
+    {
+      "file": "package/lib/manual-apply-profile.js",
+      "size": 1198,
+      "sha256": "a8f1fe5a509f957e7c8af856372223b704bb8423f84c233945467998acbb7f0d"
+    },
+    {
+      "file": "package/lib/market-migration.js",
+      "size": 3973,
+      "sha256": "cdc1f375ba07a28e5b1dc8d7c1f0cced685f43d40123c0632fb3546f981729d9"
+    },
+    {
+      "file": "package/lib/net-scope.js",
+      "size": 15926,
+      "sha256": "e4ea8b2c812f5c3f7c959c8d45b3a36d9c5579df15cd506fe0103ef6b9d1e099"
+    },
+    {
+      "file": "package/lib/next-host.js",
+      "size": 2627,
+      "sha256": "08f16c4a79a60a3c146bb0ff1805fe448433fdad37c83ae76103c2939cdc751b"
+    },
+    {
+      "file": "package/lib/official-installer-launch.jsw",
+      "size": 457,
+      "sha256": "0d4192b84ce3094f329ac8c1650b3818dd0931ca194ef65f9acb1d4c5bed8dda"
+    },
+    {
+      "file": "package/lib/official-installer.mjs",
+      "size": 3874,
+      "sha256": "b7387377aa27b562693d35971ff2b9b815ba22157cae79e520f237c7ea3943a7"
+    },
+    {
+      "file": "package/lib/official-installer.ps1",
+      "size": 4829,
+      "sha256": "2337748f015f4e20392025d714c688ede7f99d0eb463d9e3fc075c0fd7643c19"
+    },
+    {
+      "file": "package/lib/official-update.js",
+      "size": 1876,
+      "sha256": "0ef684642464b672a2f4bc47e11358e737c1269412099fb2b73b7e7d1dca0c39"
+    },
+    {
+      "file": "package/lib/official-update.wscript",
+      "size": 4812,
+      "sha256": "128b8d86048a13b797b2474b04b6a656d69d039b7737f890e4b44936ab423814"
+    },
+    {
+      "file": "package/lib/owner-admission.js",
+      "size": 4082,
+      "sha256": "0c7beeb0e324c41f01c1842739629404d230b67ea0df918c4d6f9b8e3ebdee57"
+    },
+    {
+      "file": "package/lib/patch-state.mjs",
+      "size": 1487,
+      "sha256": "99017e86c988c10c7d16996fbcc9ab97438aad5f2e31ae24c317fb66f90db210"
+    },
+    {
+      "file": "package/lib/patches/code.mjs",
+      "size": 138,
+      "sha256": "0ba0249ff611ae1d83f3b0baa7d46afc009a7b3556795f40d2841c15485e8339"
+    },
+    {
+      "file": "package/lib/patches/engine.mjs",
+      "size": 7568,
+      "sha256": "a6e2555a6cb1708e13ad159671ec1c87b5f3bba623419e14ba3516ae1e37e69e"
+    },
+    {
+      "file": "package/lib/patches/index.mjs",
+      "size": 971,
+      "sha256": "cd38a67d3d28da5f14b97f7666e10c682d4299ace18caacc19ac0f17ffae5a58"
+    },
+    {
+      "file": "package/lib/patches/new-tools.mjs",
+      "size": 128286,
+      "sha256": "acd6b446d9ccc2821743f110efd8c1487d124cbea5309194fb27d8bde27f73f3"
+    },
+    {
+      "file": "package/lib/patches/opt-in.mjs",
+      "size": 2983,
+      "sha256": "ce29d50083377bf9eca7b03e211dd64420268c8ebb22918b70560282a81245cb"
+    },
+    {
+      "file": "package/lib/patches/prompt.mjs",
+      "size": 11094,
+      "sha256": "44d3e84dc6367938e937e60ee5caa33f8298b97ae8804c1356e955800a01b57a"
+    },
+    {
+      "file": "package/lib/patches/shared.mjs",
+      "size": 5330,
+      "sha256": "d69dce5eb91944da7b1063123435fae7a5b7d54ab5276f0b4f794668b97456f1"
+    },
+    {
+      "file": "package/lib/patches/stability.mjs",
+      "size": 2688,
+      "sha256": "4ff5c5844f717c0ef184f1deb482a0bd52f0560be9be2583f39babcdfa425933"
+    },
+    {
+      "file": "package/lib/path-boundary.js",
+      "size": 993,
+      "sha256": "60757d353f889baaa0afc2ade8d7e89f3d31f7c3d153c1e5ab3e429a34ca3357"
+    },
+    {
+      "file": "package/lib/permission-migration.mjs",
+      "size": 4480,
+      "sha256": "dd6475cf6490df9abcc0c681653bebc5bf3663ac3f1ae7b37579eaac2811b45c"
+    },
+    {
+      "file": "package/lib/permission-state.js",
+      "size": 4156,
+      "sha256": "52758fa78bea5354683e3a35d9f835ad31fb385a59632851a476ea8c49ab08a1"
+    },
+    {
+      "file": "package/lib/phase1-keep.js",
+      "size": 900,
+      "sha256": "561e873223955c0bb25176441eb7cfd73d5a4e11fe7fafee240c19f9672b188c"
+    },
+    {
+      "file": "package/lib/platform-display.js",
+      "size": 621,
+      "sha256": "53ed9633a23348fbc20fd20c218e4b65e61f900529c254b32c3b105812859a16"
+    },
+    {
+      "file": "package/lib/preset-compat.js",
+      "size": 14599,
+      "sha256": "5655404535a7c247e75804a4cadb79e8c520542ea1b213a9cd2a200a57540f37"
+    },
+    {
+      "file": "package/lib/preset-diagnostic.js",
+      "size": 2824,
+      "sha256": "bb1699f825a5f5bcd62d5fe15c8197636f9bb7b8078d382073d791acadbf03c6"
+    },
+    {
+      "file": "package/lib/preset-injection.js",
+      "size": 5438,
+      "sha256": "48505a3f4f72064de371dcfc424f2d10c3c578b08d05d0243686801193c42ff9"
+    },
+    {
+      "file": "package/lib/preset-presence.js",
+      "size": 4494,
+      "sha256": "79c69c3f969e591ccb39f4405725dc87ea5f5b6e66b23c3221927904ec9d6833"
+    },
+    {
+      "file": "package/lib/presets-plugin.js",
+      "size": 3668,
+      "sha256": "e160aa0a0e4821a6f046a1b70a6dd7bad9f6edb8d6729ad1a898469054aa1ed8"
+    },
+    {
+      "file": "package/lib/presets.js",
+      "size": 4096,
+      "sha256": "9a4444b90f1a5bb7cdde7cc775d5834227544fd3c116673d3681e781dd9e2cba"
+    },
+    {
+      "file": "package/lib/probe.js",
+      "size": 2441,
+      "sha256": "dca37905b7b4e71ba70ef1e737b3eca2bb104fc850c91c72e51fa85d538874a4"
+    },
+    {
+      "file": "package/lib/reapply-cli.js",
+      "size": 177,
+      "sha256": "828722e85b4eab6a604fee6dfca88083e0e2f70725b42f101e83dc56d755ffad"
+    },
+    {
+      "file": "package/lib/reapply.js",
+      "size": 14190,
+      "sha256": "8c29bc9ca57e7a704895d5094e5dca748d4c828aabce4d5cc8a027fbde9f3c12"
+    },
+    {
+      "file": "package/lib/redteam/atomic-write.js",
+      "size": 904,
+      "sha256": "5bbe1d61047879606ebf0297dfa17a813a4569a8c1888203babf024870ac103c"
+    },
+    {
+      "file": "package/lib/redteam/client.js",
+      "size": 277505,
+      "sha256": "dabc71be2c78bdc7e7612e4ffef081492c7225f7b254d186b821b35f41dbebbb"
+    },
+    {
+      "file": "package/lib/redteam/evidence-ledger.mjs",
+      "size": 21577,
+      "sha256": "d23e62f7cf002c7b7796a868845547635a6fc4a16ec1b427a2a241ad1ac09df9"
+    },
+    {
+      "file": "package/lib/redteam/index.js",
+      "size": 25388,
+      "sha256": "fa9eae59bf8319272d4a8d2373044b3492c030a7341ba04f7317a51d12112c9b"
+    },
+    {
+      "file": "package/lib/redteam/ip-utils.js",
+      "size": 6151,
+      "sha256": "53ce639f4e184c531adb395bcb79a22b4591ca476bdbc8e7bc8a716ede5df72d"
+    },
+    {
+      "file": "package/lib/redteam/platform-config.js",
+      "size": 22397,
+      "sha256": "d4c65128fa30dc414e2e4b3612d28e6662b35c829e2ecd3c8700cb21db3825a9"
+    },
+    {
+      "file": "package/lib/redteam/preset-composition.js",
+      "size": 16915,
+      "sha256": "f4e16835fd9d73328218a146b858d159b2176946c4ce57ec259e49ca83253641"
+    },
+    {
+      "file": "package/lib/redteam/report-replay.js",
+      "size": 10490,
+      "sha256": "bc585edab2adb5f12354da84719aff3444f82a8385b5e7a517cd47abe6d0ff73"
+    },
+    {
+      "file": "package/lib/redteam/role-section.js",
+      "size": 6007,
+      "sha256": "663963612ba225d91ad030f605fe03954eb470690eec556e66d6e8f8898df775"
+    },
+    {
+      "file": "package/lib/redteam/schema.js",
+      "size": 33319,
+      "sha256": "3fbde317207d15988dd03c3f89694bbbe3999b1098a8b05609e6eb8dc7368556"
+    },
+    {
+      "file": "package/lib/redteam/score-rules.js",
+      "size": 58502,
+      "sha256": "dfba517031c8d36733045db8cee3e373d34149f03f50327536a7061ff7f9cab8"
+    },
+    {
+      "file": "package/lib/redteam/settings.js",
+      "size": 3344,
+      "sha256": "8626e308dc185b813d31305373bda00a62c44cd5c0b068d1f2a1b3d6e7a817e7"
+    },
+    {
+      "file": "package/lib/redteam/skill-availability.js",
+      "size": 17638,
+      "sha256": "dd929a7bd9962d17c848224262f084a8549ba881a00955e8d3d162827b5a577f"
+    },
+    {
+      "file": "package/lib/redteam/skill-fixes.js",
+      "size": 35078,
+      "sha256": "9a5a22c43c5d9c7282fe2d9d7418cb474afdbc998cec6cbed9757572342f7044"
+    },
+    {
+      "file": "package/lib/redteam/store-core.js",
+      "size": 341698,
+      "sha256": "278bbe3306be3c4db1ff3386a1d495e17d6294b4facde6d96ec1fe9c9d03da5b"
+    },
+    {
+      "file": "package/lib/redteam/store.js",
+      "size": 2969,
+      "sha256": "fc1262b1c312a960f03c732954e4b831cf2718681319f15aa02b2ae5dc3aaf0f"
+    },
+    {
+      "file": "package/lib/redteam/tools.js",
+      "size": 136807,
+      "sha256": "da80d404da2ed20a9eb479f399e51d47afd3b36a87a86c07584073fb13d5bd64"
+    },
+    {
+      "file": "package/lib/redteam/ui.js",
+      "size": 50696,
+      "sha256": "82e0f255dbb6801d252e4e8c603d0ab45cb0c51f91ce57d75bf62f487675f26f"
+    },
+    {
+      "file": "package/lib/redteam/validate.js",
+      "size": 3124,
+      "sha256": "415afbadbfc6be52234acd651e3a718d2b57807294aaf3dc29c06a5772663283"
+    },
+    {
+      "file": "package/lib/refusal-retry.js",
+      "size": 15081,
+      "sha256": "f065d1d231e62cd5104b35a23e32b70f9ff2d1d3e038f78a4ab1d70c606a60aa"
+    },
+    {
+      "file": "package/lib/remove-tree.js",
+      "size": 2955,
+      "sha256": "849a950cb5e817ba07460ff8bacf0adba9e1a9f81f7944535cdf67fc773cf074"
+    },
+    {
+      "file": "package/lib/restart-desktop.js",
+      "size": 16664,
+      "sha256": "6abfbd15effebbe867dcfc8e337810f36cb329a37834a083d286e8f95725a55a"
+    },
+    {
+      "file": "package/lib/restart-web.js",
+      "size": 2936,
+      "sha256": "93afd6d051e1f7a46ad3044ebea6fe726e1e3e545f4e55f033a6828034556997"
+    },
+    {
+      "file": "package/lib/restore-backup.js",
+      "size": 1157,
+      "sha256": "7d27c89939877c483ecba9d32ebad741ffbc1a9fb6fd6f32a60d03878fb813b5"
+    },
+    {
+      "file": "package/lib/retired-permissions.json",
+      "size": 11855,
+      "sha256": "fed12f52b24cb991d6366ae6cd4ec502e24d19d4109dc879ca22878090412f31"
+    },
+    {
+      "file": "package/lib/retired-permissions.mjs",
+      "size": 11519,
+      "sha256": "df238d55f8c6e33d4698016a67991e98010faa6fb208687fc82ff5f0311f3128"
+    },
+    {
+      "file": "package/lib/rewind.js",
+      "size": 22132,
+      "sha256": "9b7e650719c8e0cf0da516091734bcebe189ffa067d4502bf08f5e838ec47eab"
+    },
+    {
+      "file": "package/lib/rollback-transaction.js",
+      "size": 5358,
+      "sha256": "b717618f98bf5fe246001da41f89ba4d62b3d2126c4bd30731b7094f02566af2"
+    },
+    {
+      "file": "package/lib/rules.js",
+      "size": 17770,
+      "sha256": "4b253ec695766cf0dfbf5165a51450eb4c9270abfbcd5fab34406fa54e01bcf7"
+    },
+    {
+      "file": "package/lib/run-desktop-pnpm.mjs",
+      "size": 425,
+      "sha256": "9e4d993fd879987779b8235203f7ea1f21954ee449ffe0d1da610a24681e5d4d"
+    },
+    {
+      "file": "package/lib/runtime-layout.js",
+      "size": 326,
+      "sha256": "49bf53b7b823f4ebd8fef1c6d1d961448b7bd64eb8956180d863ded62b011abc"
+    },
+    {
+      "file": "package/lib/selfcheck.js",
+      "size": 16428,
+      "sha256": "c57e72cf0c97c3328a1406f3846db6b219b667efd32e5a3c7b122c3c48bd824f"
+    },
+    {
+      "file": "package/lib/settle-policy.js",
+      "size": 2070,
+      "sha256": "d3f8b616919d4435748cc779d3ba9c186d8973b9f5fbe3484cf8c9a7a49422ae"
+    },
+    {
+      "file": "package/lib/signed-sidecars.mjs",
+      "size": 41897,
+      "sha256": "77503dc080aa2f67ddb0e8ada6eda9ef19ab6e288d84d094e2cb9e8238c1acb1"
+    },
+    {
+      "file": "package/lib/skills.js",
+      "size": 27267,
+      "sha256": "643c08446cbee650817b2720a38d07e7a1818eb18ef8b6a69b82dfcedc898cd5"
+    },
+    {
+      "file": "package/lib/steering.js",
+      "size": 4483,
+      "sha256": "6ce96659ab71a689605517ddc09de093e30a201d29c8fbcd3632ae606a102f10"
+    },
+    {
+      "file": "package/lib/stream-observation.js",
+      "size": 1179,
+      "sha256": "e35393642a0d2565f8c043bda83a12a7cd4266e1b3ca6ca99dbe4bb4774ac0ad"
+    },
+    {
+      "file": "package/lib/surface.js",
+      "size": 3113,
+      "sha256": "b1d4c483f9cd04887bad2c275f2d2ce172be4aa5e153b3f5b4d72195396472f8"
+    },
+    {
+      "file": "package/lib/table-key.js",
+      "size": 915,
+      "sha256": "cd7ab3512992f35f5bc08150da245f60bf4f11efbf83f3120583a8e7ef821cda"
+    },
+    {
+      "file": "package/lib/table-read.js",
+      "size": 567,
+      "sha256": "b97cd96220253eadacb1f9164bf574287b3eda7b5d9c2fad41911993ade8bf8e"
+    },
+    {
+      "file": "package/lib/tar-import.js",
+      "size": 6247,
+      "sha256": "219954b909a1cb3171863824ed0c554dc1ecc89d874e406d0f9b7f7c76784d53"
+    },
+    {
+      "file": "package/lib/tuning.js",
+      "size": 5627,
+      "sha256": "0dccd3486a386ad5783d34bd6185ed3d2362be5c91b91c24244f14905a398f2c"
+    },
+    {
+      "file": "package/lib/uninstall-restart.js",
+      "size": 3170,
+      "sha256": "68b45fa453240b9da3e2cd0a5de7de2011ad1083f8b1e8ca9218ce3243883c26"
+    },
+    {
+      "file": "package/lib/uninstall.js",
+      "size": 9665,
+      "sha256": "f10b7bb27e69f56aaf81b43608aaee2b729d89d88c9aeeddf36350529bb3d2bd"
+    },
+    {
+      "file": "package/lib/update-download.js",
+      "size": 1332,
+      "sha256": "5b43128ffd136dd2f74b95a34268b96ddc686db60238970cd5d8cf4334e65f3d"
+    },
+    {
+      "file": "package/lib/update-http.js",
+      "size": 12158,
+      "sha256": "d075d487941998ca79f3ad8ec9ac8acd8f90d23512e573f948bf0ffcbe11da3b"
+    },
+    {
+      "file": "package/lib/update-install.js",
+      "size": 13203,
+      "sha256": "9ad15b162c286758f8c741e95a0d304845b2fa40112eb94f371af81d64225043"
+    },
+    {
+      "file": "package/lib/update-integrity.js",
+      "size": 2914,
+      "sha256": "d3c17ee092dc11ec515ac717c46c0fa474416f7d0948ab035b6f63c493e7de22"
+    },
+    {
+      "file": "package/lib/update-mirror.js",
+      "size": 1347,
+      "sha256": "10d854c036356b62902faafd5ca22130d0b8245fc0fd9640d095c49349d3b48e"
+    },
+    {
+      "file": "package/lib/update-net.js",
+      "size": 9650,
+      "sha256": "18ba06809b1d7e4e697389ae3f2816407bafb8a37be413a3f0c99b6c370621eb"
+    },
+    {
+      "file": "package/lib/update-policy.js",
+      "size": 12937,
+      "sha256": "b5a3a282ee9eec28e38bca4da56c93e9ed927750d154ff539c2474e17176664f"
+    },
+    {
+      "file": "package/lib/update-secrets.js",
+      "size": 7067,
+      "sha256": "d8b26a8bce5556e4da933a84f054f5f8608f1b10d39ccb1184025c28ec10d265"
+    },
+    {
+      "file": "package/lib/update-socks.js",
+      "size": 2857,
+      "sha256": "4e4c3a31898d4de0c02fc607046fe822da769b3ef8889bbbfeef4501a51fb2f1"
+    },
+    {
+      "file": "package/lib/update-state.js",
+      "size": 7280,
+      "sha256": "ddcedc34fc984e9352475300ce4c0382bfc4001510c19b22b5b8041eab883e40"
+    },
+    {
+      "file": "package/lib/update-system-proxy.js",
+      "size": 2643,
+      "sha256": "0c44f6b54043dc6dcc589d1e8f4e0415bc277d59b6b9f820e6769dd847ce080c"
+    },
+    {
+      "file": "package/lib/update-targets.js",
+      "size": 1104,
+      "sha256": "fbe41f30676f9d298e8f3c0d3edec3ba0ff871cf6d2cdfa6b4c575c0329324c0"
+    },
+    {
+      "file": "package/lib/update.js",
+      "size": 53106,
+      "sha256": "1a2b9d4ee97789d7a6c5fcb48e312e8553b36db5366a8aed696181734d225322"
+    },
+    {
+      "file": "package/lib/web-restart-guard.mjs",
+      "size": 1257,
+      "sha256": "985e6bcc463b5f8ced6bd3cdfb5f6591f2009ae32adf2e40780cd46ba5863f1c"
+    },
+    {
+      "file": "package/lib/web.js",
+      "size": 4491,
+      "sha256": "d2e8e52d7cd32033c28e87129ac1779c12d370dc3db900495a80e022db2f2290"
+    },
+    {
+      "file": "package/lib/windows-asar-handoff.js",
+      "size": 24585,
+      "sha256": "a294ad482c60ed4fed773bfb70247fdffc16adee9c2048904661d6cb650746d0"
+    },
+    {
+      "file": "package/lib/windows-runtime-check.mjs",
+      "size": 5496,
+      "sha256": "00d81752ddad18127cd837f3b7500dc4ba883cca851b58b85cae130f9f301766"
+    },
+    {
+      "file": "package/lib/windows-runtime-job.mjs",
+      "size": 2250,
+      "sha256": "7c8fb4f270e3acd0a821db53a80ef23a209566b12febbfe04a9745718f0adf49"
+    },
+    {
+      "file": "package/lib/windows-runtime-paths.mjs",
+      "size": 1173,
+      "sha256": "ac2f6c0ce4d15760213fec1aace0c0014a74f5d858d15e5e1de67af07326c64a"
+    },
+    {
+      "file": "package/lib/windows-runtime-releases.mjs",
+      "size": 2236,
+      "sha256": "025d929bd80dad36dfcbf4c723c458bd73914966cdd2fb37e27c2b7b21745e1e"
+    },
+    {
+      "file": "package/lib/windows-runtime-repair.mjs",
+      "size": 10846,
+      "sha256": "302e3a8505f18d3650ba01c68868074dc5b5b2c7040a5f1f5c14b8b9837f3b89"
+    },
+    {
+      "file": "package/lib/windows-runtime-worker.mjs",
+      "size": 371,
+      "sha256": "e54b08f9a29a89d36de79b9593954110005b38e5239d7ba8cc0bf4f168e2f228"
+    },
+    {
+      "file": "package/lib/yaml-runtime.mjs",
+      "size": 437,
+      "sha256": "367be749f3ebc1a52d9262ab51110d15233dc8cadb4b5c08e3cb2dd93e66781d"
+    },
+    {
+      "file": "package/lib/zip-extract.js",
+      "size": 6605,
+      "sha256": "be668d4d6c727dcaba978e7235dd90a0b6f1e9945912df0591a91f485015c5b3"
+    },
+    {
+      "file": "package/LICENSE",
+      "size": 1063,
+      "sha256": "1aa8847f960d236c300a89939174c91c34e52a9d73a2d5d0652a367d322a781b"
+    },
+    {
+      "file": "package/locale/en.json",
+      "size": 54,
+      "sha256": "d9e61eff01ba3219816ba995a5bad85ef39389f16905be45152baf11e4d36058"
+    },
+    {
+      "file": "package/locale/zh.json",
+      "size": 54,
+      "sha256": "ec5663b36374acfeae16cff5a064b77989d3aaa40f39d99b771a21e8fe9eb1fb"
+    },
+    {
+      "file": "package/node_modules/yaml/bin.mjs",
+      "size": 310,
+      "sha256": "faebbf70669988b5be13130907adf7b788145960448eab08e92e66189e72f448"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/compose-collection.js",
+      "size": 3500,
+      "sha256": "7fa2b7a37902d99bf924c3e4db7b003202837597a7815d9917736dbd1861b7f6"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/compose-doc.js",
+      "size": 1555,
+      "sha256": "0ec9140185c6d965783c4d3e9ae427fb4a377935dd20d8872eb35b56ec461579"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/compose-node.js",
+      "size": 4122,
+      "sha256": "c6ddd844d89a2086cc1c4cc643cae6361e7fae0728dc0f71066ded02bb7b5d12"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/compose-scalar.js",
+      "size": 3316,
+      "sha256": "3b7d0f5876dd7c33b8f2bf896178008283be8e4a82495070dc638a922e202e07"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/composer.js",
+      "size": 8484,
+      "sha256": "214e221c39346468e4b7713d775bfa9dca87695463ac795399e66b91a06540cc"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/resolve-block-map.js",
+      "size": 4915,
+      "sha256": "ffa61d87f9f0e58a5e05c54073f67c34c4575234f357bcaba6fb164e36996b97"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/resolve-block-scalar.js",
+      "size": 7447,
+      "sha256": "2a89c2b128e143a98f61751b9ab7dd08d140105c185ece6a687015ea8e0be036"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/resolve-block-seq.js",
+      "size": 1740,
+      "sha256": "7905b607f90dc9078463fd40e3fbb22537e45e0ef2514fc6c662526b4cdc2ec6"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/resolve-end.js",
+      "size": 1239,
+      "sha256": "e0a32e1b8c5649ea14152b0c0d45fbd64d46dbfa299a7328b71421e49ee48db2"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/resolve-flow-collection.js",
+      "size": 8778,
+      "sha256": "957722ee22cb72b48e9d78ed6dabdca97fcbff188cad1f362864a959b184925f"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/resolve-flow-scalar.js",
+      "size": 7355,
+      "sha256": "5516b92d61fedb6dbfb4523a7aa6c44c12b627e18da5178eafa28324aef4ff7d"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/resolve-props.js",
+      "size": 5552,
+      "sha256": "4b6c34fe620ddaf31e06c44a1acbbbe8e49a617ae805bb8dca70a278812c16cb"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/util-contains-newline.js",
+      "size": 1051,
+      "sha256": "4810ffba0d74ebb913731e1369ea17f6fef20df2feb2ef0bd8553e439f4a6b78"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/util-empty-scalar-position.js",
+      "size": 816,
+      "sha256": "571d615e24fd379998df23e29df09f127349f4757fc4cbad176aecbfe77b7d82"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/util-flow-indent-check.js",
+      "size": 494,
+      "sha256": "ebab50fc461c9eaffe07c807dde4aff4f8c5976f5aa4e8f02608ed57ef52a690"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/compose/util-map-includes.js",
+      "size": 428,
+      "sha256": "584a79bdaf93b530fee951c888daf844a6a329f672ffb57450b39f72b0bdfb95"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/doc/anchors.js",
+      "size": 2276,
+      "sha256": "0d5c8fd9bf01e2f4eb0cf08771705e0c0efbd05d9835714fc94850d943003cc6"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/doc/applyReviver.js",
+      "size": 1923,
+      "sha256": "b653aa07fcd8619637c1dbf6151d9de5e22efcb3becfd4dff86cdcf4bb2f1a97"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/doc/createNode.js",
+      "size": 3061,
+      "sha256": "80a8212199fa1591e0836c0b19e05f9734dd5e6a7dcd54d6da1e4f2a20f2450c"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/doc/directives.js",
+      "size": 6188,
+      "sha256": "688805b988a34cf7c2f6e5b6c3f1e6a798b22b4eaa450286df095d6b741fedf0"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/doc/Document.js",
+      "size": 12903,
+      "sha256": "6b9c9187a04d13331c07d7193baf29b0547fd20de042e1fd57289f13d61ad196"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/errors.js",
+      "size": 2023,
+      "sha256": "410bb3397beb0d3a8c649d048b6e087bddf1f7114832eaf94be0fcbb4a8af29b"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/index.js",
+      "size": 879,
+      "sha256": "c7d10350202ee8cb14febfce6b559c93760405cc4738a89c10abcb3c44fd6990"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/log.js",
+      "size": 260,
+      "sha256": "2e7d7edee783c901f36a8f986d126f15f33ac504fe17d4655e6846869d07b9e4"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/addPairToJSMap.js",
+      "size": 2289,
+      "sha256": "67cc22455591363a78723876f73640c5712161bb840423e705820666cb0d3ada"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/Alias.js",
+      "size": 3998,
+      "sha256": "0aaa9956d9f965e29f391c268baca1e7f9c50649b900128a9e5e669450d76411"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/Collection.js",
+      "size": 5076,
+      "sha256": "f18de1edc4f5a3ae163a6ca894e2b4debd3a8c480338f580ac6cdffebbfc4bc9"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/identity.js",
+      "size": 1513,
+      "sha256": "da71af70da393500ab6e3cdbceba9c66965bc89c3401388c9ad422c91abf467f"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/Node.js",
+      "size": 1339,
+      "sha256": "aaf0e1042d4b11f4760f7de032ec99ac49dda1742e55911f5a4df182cbd5471f"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/Pair.js",
+      "size": 1124,
+      "sha256": "a9f0acf0f06eab7852a99418a07628fd0e26476895c90af3ae66bab8704e9b11"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/Scalar.js",
+      "size": 700,
+      "sha256": "80a4961d380ec00c5eb9a47f29dfb378437d055910e163a9ebd9accf032b6e03"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/toJS.js",
+      "size": 1266,
+      "sha256": "80f2431eaef0c531ab93b1a8883206394ae3fac75732cc683cdabfdcc00dd724"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/YAMLMap.js",
+      "size": 4957,
+      "sha256": "42b884f36dfb23248e9f2200bce5e7a6007f90e0adfd228de8079346e9627737"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/nodes/YAMLSeq.js",
+      "size": 3573,
+      "sha256": "75d12e1a5edbf1e3d04d6310ffdaf553a3a1ff7d12643cfa428330ca7189604d"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/parse/cst-scalar.js",
+      "size": 9235,
+      "sha256": "e30a85b8b613badfb50039938fbb5bbbafbd5f9f95f3a630300ad3dec5fb3dc8"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/parse/cst-stringify.js",
+      "size": 1775,
+      "sha256": "275b500e3f1a0067d5d8671af5c536963a46d4921e49cf156547f796067b8810"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/parse/cst-visit.js",
+      "size": 3966,
+      "sha256": "0baadd57686b26163ba71e7323a9208fcba81978e9ecebbad80afaa8baa61788"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/parse/cst.js",
+      "size": 2886,
+      "sha256": "8bf6c87dc02b9375750d550a9099cb1cd1cd71ca9da68f1a0798844a0f76bf8f"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/parse/lexer.js",
+      "size": 24138,
+      "sha256": "14d3a6e0f1bf7945a92dfa0366f61bcd122aa3c62addb6fbfdaadd796c634036"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/parse/line-counter.js",
+      "size": 1419,
+      "sha256": "2428d1b9a18ad7d8dabc7e12276e0fd90446c9e3433f1501e6bb43e111ad63c0"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/parse/parser.js",
+      "size": 35393,
+      "sha256": "761580b1ad5b36b6fd5e2ffb411798cb5603f8fc46ff11ad8e68ca2ba32a405f"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/public-api.js",
+      "size": 3992,
+      "sha256": "1635da91bae6389b88d38bc99c57fa6ed71c017b026cb80be9cead10bbafa499"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/common/map.js",
+      "size": 439,
+      "sha256": "6094c4919ff0051a663866cf75df489be51987d808f0862b9b9e36d4090182a7"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/common/null.js",
+      "size": 434,
+      "sha256": "6666e819b0dd4c9eac1498e8520e23943abf2c9d92cee72b9c5607557800eb14"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/common/seq.js",
+      "size": 440,
+      "sha256": "446dc09d297b2b9823d981f3c44e595f8d87c2ce97e2435e1ecc01bc6c31f4b9"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/common/string.js",
+      "size": 421,
+      "sha256": "830740273a4f0a39b94549377cb12183ab8ce558dfb12818f7b295fe261fc08e"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/core/bool.js",
+      "size": 607,
+      "sha256": "9d4b1fe540d36d8e09cf5799b8abed53e4ee620425d3d6712e8a50c927752615"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/core/float.js",
+      "size": 1399,
+      "sha256": "b24b968b6b714be9650480e07f10d039f145e88e4299ce2268eed57de02673a8"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/core/int.js",
+      "size": 1324,
+      "sha256": "dc7ae60f465273fd7e5dfd6b7f686ac47887fa02db3fe9ec603290003cc9baff"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/core/schema.js",
+      "size": 480,
+      "sha256": "92e75125989595b02d9b9f8d6788076d4c1ec173bfa4b0f04eabaaff86153dd9"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/json/schema.js",
+      "size": 1867,
+      "sha256": "a33036dc6f8916682f9494431ad7ffb1116af7616aa83439b1a956b628e44068"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/Schema.js",
+      "size": 1495,
+      "sha256": "515d6576e94a5cc96c999cd9da230f7ef79d8fbea1f4c6c6939631ef122fb50e"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/tags.js",
+      "size": 2962,
+      "sha256": "c8085f537d22c3f7f17ea2906ddc11fc69b0106d5447aac2953eec19c025f136"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/binary.js",
+      "size": 2315,
+      "sha256": "ad5b0407d199dda7bc4fbacaee90d2a2a99540c8ced44c13bdf6974cb6dc3ef1"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/bool.js",
+      "size": 787,
+      "sha256": "1d605f63430047574323f352893ba3c52fc73fbd1b52e47fa6dec2eb375301a5"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/float.js",
+      "size": 1515,
+      "sha256": "40e68189590e6924d063f2b88c7b2415dcb2f796fbd6e9af18e9b119eed3ce23"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/int.js",
+      "size": 2132,
+      "sha256": "6c83bf34c4ecfa722eff2c252c8bdf95661777738c9971c4ccda3a5413218d80"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/merge.js",
+      "size": 2524,
+      "sha256": "f3ac8d7fb4701053e97d5399bdacde15cdc662420cd7e85de349eb20330dab5e"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/omap.js",
+      "size": 2473,
+      "sha256": "fb3d04682a48ec1e0ad26c1afc8a85d1e6c814942ca6eba8bfb94a6571d3e9a6"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/pairs.js",
+      "size": 2751,
+      "sha256": "3c37806050903fd81b51e597bfe7acfff972e788e9a1b3c0148f17b32da3f568"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/schema.js",
+      "size": 860,
+      "sha256": "1e684cad435d9e9601aa56dd4d55243369a010e75edba21ff31d7be84c8600eb"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/set.js",
+      "size": 3030,
+      "sha256": "0cdce6c41328c116fc17f5660a79f8995af8d0227e424e89177a30894138b687"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/schema/yaml-1.1/timestamp.js",
+      "size": 3698,
+      "sha256": "18fb9beee49f0f3452601ba01b46ae1d6e49bf4a63b499e9eff28366e3dfcb5d"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/stringify/foldFlowLines.js",
+      "size": 4794,
+      "sha256": "1a6360496e3cb52767d4c346655307c978cb2c94853229152f97017c4209745a"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/stringify/stringify.js",
+      "size": 4400,
+      "sha256": "af3ccd112cba318ff9b4686ed9afd0b33fc238da51954fd431dc4c7a9db0b455"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/stringify/stringifyCollection.js",
+      "size": 5552,
+      "sha256": "0d2babd8428322fe6a9f5cd10fde361a1d8dedae662fd4245c6d151e4a5ae013"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/stringify/stringifyComment.js",
+      "size": 724,
+      "sha256": "20d3dc6bebda3efc2394ca162455ce9e4691b6c60995b5b4418b30659e09e03e"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/stringify/stringifyDocument.js",
+      "size": 2983,
+      "sha256": "3ca3818dc9e81ee7e45f0e26792065f47fccee99b6150e76a94fcbb3d0306421"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/stringify/stringifyNumber.js",
+      "size": 778,
+      "sha256": "e0d02220e66fedc267b435e5d13d2383e24c8460562d815f670a169dadc2859f"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/stringify/stringifyPair.js",
+      "size": 5285,
+      "sha256": "4074dc125fdad4ef2ec8bab4fbf7ece4b399ecd2fbd1813c4a316e88243f1179"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/stringify/stringifyString.js",
+      "size": 13164,
+      "sha256": "0fd2e43243792cfa0a1d8cea13ba8e05ddaf6fb1296a4fde497b956454bfa44c"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/util.js",
+      "size": 594,
+      "sha256": "e6b73d7297c4253e5299d4f97dc2c05e6e30d69ace66962412f6ab9690d4d412"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/dist/visit.js",
+      "size": 9107,
+      "sha256": "d9daffd11ec68755a7238684ae3f9c64f59dc86338d0e7cbe521a8fc1d45bd19"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/index.js",
+      "size": 191,
+      "sha256": "5ae196b7abe55bed1d4d11f7eeba63aeda0c49fb73eb3c7359e3d6b9a080696b"
+    },
+    {
+      "file": "package/node_modules/yaml/browser/package.json",
+      "size": 23,
+      "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/cli.d.ts",
+      "size": 1254,
+      "sha256": "e31d2f97aadbc0ff370a134851af7757885cfcfcfa3a675cd59feb7872e4f91e"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/cli.mjs",
+      "size": 7462,
+      "sha256": "0ad1d42d88c0648fb6fbd158b21dcc2b4daa2e34e4d4df7aa949d6978d343d4d"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/compose-collection.d.ts",
+      "size": 582,
+      "sha256": "88460b54f95b8bc0294d2071430ec0e2c1e8f8aef2206646c027425a94767faf"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/compose-collection.js",
+      "size": 3613,
+      "sha256": "a7db11a1a7987d6412df8adbbb85ccd4370171f82265703b2b6af2d13c45d646"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/compose-doc.d.ts",
+      "size": 623,
+      "sha256": "ba8002d807e2b012f40e877b56bdad9ce0a6e215da96dc2319688b56e2a57212"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/compose-doc.js",
+      "size": 1615,
+      "sha256": "0f388537747b5c1a241639413f17fc2b5f831451b5017d6902e46db6842a5fe4"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/compose-node.d.ts",
+      "size": 1225,
+      "sha256": "8045fa3122bf1c4b97dfb13a404f17d2d2b490521a4607b2ed5eb09b1f9c2a1a"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/compose-node.js",
+      "size": 4269,
+      "sha256": "86562c85e4e5737d28b24aae2030b97bc9b672e1f2de5da9e4d25c4571e4345c"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/compose-scalar.d.ts",
+      "size": 393,
+      "sha256": "fc7fb9cb5044dfbfc552aed73d8b8e33b7e0de07bd3421f1d28c46b8ef4d5ba6"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/compose-scalar.js",
+      "size": 3446,
+      "sha256": "37920472755bdaa76399b6d33872f0015ae1fd9ba7faa031c03d501aa8c3e903"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/composer.d.ts",
+      "size": 2652,
+      "sha256": "3e7ae921a43416e155d7bbe5b4229b7686cfa6a20af0a3ae5a79dfe127355c21"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/composer.js",
+      "size": 8692,
+      "sha256": "509c0bdb4cef641cc784c130b6cc2b350752f6841798daa1a13cbcaf4fc74c46"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-block-map.d.ts",
+      "size": 457,
+      "sha256": "905f841ddfebf6b28a63423c0ff43fc17d4067f4021f7ba0fac4e93bc0c2d449"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-block-map.js",
+      "size": 5071,
+      "sha256": "dcfada448c8fc532ebba96d6788a4b41bb015fc5e697a9544ff429b9c4e4c70a"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-block-scalar.d.ts",
+      "size": 484,
+      "sha256": "acf6a9b33859e4409b56e68e919061f6daf40132529ec49bd5ba36b7ac2a1f92"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-block-scalar.js",
+      "size": 7500,
+      "sha256": "af562e2e3cd7ee7b3cb9342984177f6b5c77de73121e87695db3ff635e12d152"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-block-seq.d.ts",
+      "size": 467,
+      "sha256": "ffd6665710fd9c50d2eb87a584547b4ec583b39e8b639741b770be7ebcb757ea"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-block-seq.js",
+      "size": 1812,
+      "sha256": "18f54a39d73b600ebbd74a343e6671d0d08423f125bd86963b72dc24d6261911"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-end.d.ts",
+      "size": 283,
+      "sha256": "df9c83d8eac50c9214400faa415eaee2199288d3b87aaf381fc396799a128407"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-end.js",
+      "size": 1264,
+      "sha256": "532bf56299183e75bb7c20db75321367c28393b66ecb8ffd540faedd9817f116"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-flow-collection.d.ts",
+      "size": 636,
+      "sha256": "3f4d40133ff3c69fbb42e7eb758645c4288a52aaa3b1c9b6936339342ca07bd1"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-flow-collection.js",
+      "size": 8927,
+      "sha256": "242470b54c0deba1507babba2e879f3005ed2ee3bd53a36affb6ecf82fddd375"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-flow-scalar.d.ts",
+      "size": 437,
+      "sha256": "1e52c1052cad40acf62ba232ff1678c132aff44563e8fd553988c8bd7d282333"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-flow-scalar.js",
+      "size": 7417,
+      "sha256": "13bcd9d37afd4ffec4b1b3bc9ae1ecc2cff97e7f7c91b5f58b71c99ddd526b05"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-props.d.ts",
+      "size": 848,
+      "sha256": "f79e69096d500e49deeabf6b4e6bd5d3a51a52170e2ad07300349b963d110547"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/resolve-props.js",
+      "size": 5579,
+      "sha256": "0b49c6af0145c309883dbf24d1a00260c0c090412be10aaa301de126dad15983"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/util-contains-newline.d.ts",
+      "size": 131,
+      "sha256": "29d5bb59a4240ce49fb0bea3689f4a7ea6ba936374029db1f16931f50faecb97"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/util-contains-newline.js",
+      "size": 1081,
+      "sha256": "60182618fc9fa669e74ab74f4231c15b5d24bc52ab0a419684bb827a00d69be6"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/util-empty-scalar-position.d.ts",
+      "size": 161,
+      "sha256": "cd2cc1240eb3720e7154b4ae91116822cc59a5349436ed7631fb9f43302871c3"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/util-empty-scalar-position.js",
+      "size": 850,
+      "sha256": "460516395ef7e961d5248e047ee6d52084f279b76e8af9f3c2bac92da1c7d656"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/util-flow-indent-check.d.ts",
+      "size": 221,
+      "sha256": "60a9bbaf35ee0007d0925f376c067a3aa21b32485627cfcba948900a75eb42eb"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/util-flow-indent-check.js",
+      "size": 547,
+      "sha256": "c7c0c9837a1f828de19eb3ee0947dff39c4f69222c762aed9fa2fe14fc46ee3e"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/util-map-includes.d.ts",
+      "size": 260,
+      "sha256": "5424ca8906bc44d732c1b677a250bc85cd0942461c1d53e6408930cdd9e6e029"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/compose/util-map-includes.js",
+      "size": 471,
+      "sha256": "0330dc34072cb499493176b293228631ca8ebaaaddcdc0e63b02bf24f6a25c2d"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/anchors.d.ts",
+      "size": 958,
+      "sha256": "17b91b170b12687f10167b9e0a712e25ef4bfdc8b1f465e0b756e4512be08773"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/anchors.js",
+      "size": 2386,
+      "sha256": "ea9a479b1e98d88235ffa6736d0405e2119e9dde7b5249b72185488ab2527261"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/applyReviver.d.ts",
+      "size": 445,
+      "sha256": "bc41a8e33caf4d193b0c49ec70d1e8db5ce3312eafe5447c6c1d5a2084fece12"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/applyReviver.js",
+      "size": 1950,
+      "sha256": "7271668f41f264e4b9aeb184629cfd11c510b401c5a797fa7194d17a9652976e"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/createNode.d.ts",
+      "size": 662,
+      "sha256": "33a6d7b07c85ac0cef9a021b78b52e2d901d2ebfd5458db68f229ca482c1910c"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/createNode.js",
+      "size": 3138,
+      "sha256": "a39d14026d4cc6ff8d76d90db30c41facc26a146ebed30783bcf28e40b5caa65"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/directives.d.ts",
+      "size": 1910,
+      "sha256": "9e5b8137b7ee679d31b35221503282561e764116d8b007c5419b6f9d60765683"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/directives.js",
+      "size": 6237,
+      "sha256": "8f02c3c03571e377e33680b68027d4336234d7a6da3d8c6a8b7f1183c1c428ff"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/Document.d.ts",
+      "size": 6540,
+      "sha256": "df9b266bceb94167c2e8ae25db37d31a28de02ae89ff58e8174708afdec26738"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/doc/Document.js",
+      "size": 13114,
+      "sha256": "9bc1c9a56de3902d554e77193125b6aadcfaec743073b3417b22c95a8f7d7923"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/errors.d.ts",
+      "size": 1260,
+      "sha256": "bea7cae6a8b2d41fd1a9d70475b54d741dd7ca2103904934858108eec0336a69"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/errors.js",
+      "size": 2118,
+      "sha256": "c389d9c448193ce1bcb9641f5eda62cbe56467b2104357d2fc8dd86df88cb07b"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/index.d.ts",
+      "size": 1394,
+      "sha256": "9f85a1810d42f75e1abb4fc94be585aae1fdac8ae752c76b912d95aef61bf5de"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/index.js",
+      "size": 1769,
+      "sha256": "2d58984e0ae80de4acbd8f009fab332f5ce77d9e1a5f138a3058a0ada6567fb9"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/log.d.ts",
+      "size": 226,
+      "sha256": "7c33f11a56ba4e79efc4ddae85f8a4a888e216d2bf66c863f344d403437ffc74"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/log.js",
+      "size": 459,
+      "sha256": "f6ccc3593357801851aa1023b202f842733043ac3b25773048d836f89de8108d"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/addPairToJSMap.d.ts",
+      "size": 236,
+      "sha256": "8f648847b52020c1c0cdfcc40d7bcab72ea470201a631004fde4d85ccbc0c4c7"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+      "size": 2338,
+      "sha256": "e4977864d75c1fdbf7fc78c9f4329406e153deccfff090fd812dae2b27e6c2c2"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Alias.d.ts",
+      "size": 1077,
+      "sha256": "a971cba9f67e1c87014a2a544c24bc58bad1983970dfa66051b42ae441da1f46"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Alias.js",
+      "size": 4042,
+      "sha256": "139f5fbb3e7727a9cea89e16b2518f9ffe2e3a37cfb46717e60d23da7d6e739e"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Collection.d.ts",
+      "size": 2909,
+      "sha256": "06b37153d512000a91cad6fcbae75ca795ecec00469effaa8916101a00d5b9e2"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Collection.js",
+      "size": 5221,
+      "sha256": "e2d3ffdc9a997774602e72b296fba641558bc7355c9f12a3ee0502fb1e541306"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/identity.d.ts",
+      "size": 1379,
+      "sha256": "a00362ee43d422bcd8239110b8b5da39f1122651a1809be83a518b1298fa6af8"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/identity.js",
+      "size": 1794,
+      "sha256": "1a7cb042ae725ff68d05dc503efbbecbe65281f18b23dfc23f12d1749a440cfe"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Node.d.ts",
+      "size": 2538,
+      "sha256": "961fa18e1658f3f8e38c23e1a9bc3f4d7be75b056a94700291d5f82f57524ff0"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Node.js",
+      "size": 1382,
+      "sha256": "b57b42071f7ebab633626858656ec5187617f2290c272e87edc57467ef591215"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Pair.d.ts",
+      "size": 1118,
+      "sha256": "7821d3b702e0c672329c4d036c7037ecf2e5e758eceb5e740dde1355606dc9f2"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Pair.js",
+      "size": 1232,
+      "sha256": "d5dad67916ba0e864a892da63265a062c45c15a191349ef50a540f2ddbae93e5"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Scalar.d.ts",
+      "size": 1792,
+      "sha256": "afb5e9a110ff72b60783e0fe65ce1a28adbe6ab5f30d2dc31e2fb099e0f86de4"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/Scalar.js",
+      "size": 759,
+      "sha256": "616ac0f6a0a5a6565307a4bb4443691b0dd019c03d6bb8777353750bd3459487"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/toJS.d.ts",
+      "size": 986,
+      "sha256": "cbef1abd1f8987dee5c9ed8c768a880fbfbff7f7053e063403090f48335c8e4e"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/toJS.js",
+      "size": 1292,
+      "sha256": "34de93bb4e16abbf317210a7bd1b062ed20acb028cd8395b69b591f433e277b6"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/YAMLMap.d.ts",
+      "size": 2376,
+      "sha256": "57cbeb55ec95326d068a2ce33403e1b795f2113487f07c1f53b1eaf9c21ff2ce"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/YAMLMap.js",
+      "size": 5105,
+      "sha256": "d140cfc5aa8d28737bd3c993d977d5a10ab81efe221e36708ac45b3cf18f5dce"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/YAMLSeq.d.ts",
+      "size": 2511,
+      "sha256": "8a641e3402f2988bf993007bd814faba348b813fc4058fce5b06de3e81ed511a"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/nodes/YAMLSeq.js",
+      "size": 3667,
+      "sha256": "9f89417f3cba5f22a4436f67a9ff9dce627344b5874d2ed7957ff9acffb030e4"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/options.d.ts",
+      "size": 11186,
+      "sha256": "1720be851bdb7cdbff68061522a71d9ddaa69db1fe90c6819a26953da05942f2"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/cst-scalar.d.ts",
+      "size": 3528,
+      "sha256": "079c02dc397960da2786db71d7c9e716475377bcedd81dede034f8a9f94c71b8"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/cst-scalar.js",
+      "size": 9382,
+      "sha256": "2f72b634348b04b395408ac427fb4f8ee67432244c327561d4b755a28a783b34"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/cst-stringify.d.ts",
+      "size": 310,
+      "sha256": "a7595cbb1b354b54dff14a6bb87d471e6d53b63de101a1b4d9d82d3d3f6eddec"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/cst-stringify.js",
+      "size": 1799,
+      "sha256": "4d14a7a286cff9c1a578ab15839388ea76f77ae79293db25b235394bcc377b51"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/cst-visit.d.ts",
+      "size": 2241,
+      "sha256": "1f49a85a97e01a26245fd74232b3b301ebe408fb4e969e72e537aa6ffbd3fe14"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/cst-visit.js",
+      "size": 3986,
+      "sha256": "525535fc05841407420be6505804c74d873eb3aaa9319679896f7a24a474ca01"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/cst.d.ts",
+      "size": 3500,
+      "sha256": "9c38563e4eabfffa597c4d6b9aa16e11e7f9a636f0dd80dd0a8bce1f6f0b2108"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/cst.js",
+      "size": 3242,
+      "sha256": "acc25760d010068844f36f4aefc7fe6f5f6048fd7f8fcc29d4290e154819d1a4"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/lexer.d.ts",
+      "size": 2921,
+      "sha256": "c7200ae85e414d5ed1d3c9507ae38c097050161f57eb1a70bef021d796af87a7"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/lexer.js",
+      "size": 24149,
+      "sha256": "cb30a2c4628e270ee810530217f3f7bb0f2730ab89f8fbaf1f8a73ccd1883cf5"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/line-counter.d.ts",
+      "size": 733,
+      "sha256": "3dfcd0a3bfa70b53135db3cf2e4ddcb7eccc3e4418ce833ae24eecd06928328f"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/line-counter.js",
+      "size": 1445,
+      "sha256": "ddfd11ca2cdd42d36bc6c3090a31c21e6bbcc90bf3498bf6aacfbb30c5d79436"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/parser.d.ts",
+      "size": 2534,
+      "sha256": "4edb4ff36b17b2cf19014b2c901a6bdcdd0d8f732bcf3a11aa6fd0a111198e27"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/parse/parser.js",
+      "size": 35551,
+      "sha256": "0adc5ffa51ffa4c0ceed1f80efa8b188d10f58c7b9389a6d46bc861e6bff34e1"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/public-api.d.ts",
+      "size": 2864,
+      "sha256": "810f0d14ce416a343dcdd0d3074c38c094505e664c90636b113d048471c292e2"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/public-api.js",
+      "size": 4187,
+      "sha256": "9b318ac7b3a3751127c74f59dd1dd209230a70ca116000348b82faae189f72f0"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/common/map.d.ts",
+      "size": 88,
+      "sha256": "e1b042779d17b69719d34f31822ddba8aa6f5eb15f221b02105785f4447e7f5b"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/common/map.js",
+      "size": 483,
+      "sha256": "769207eaa56e34c113da10cdc22da845f92b4080ff2b921a72847a38d3ac03d8"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/common/null.d.ts",
+      "size": 108,
+      "sha256": "68c7d5fe67e3dd9e0ae4809a37541e79c86c639758f6d93c478c900a23b3c715"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/common/null.js",
+      "size": 469,
+      "sha256": "f5d5f694ea3a42ef136e0fbcc674dfd7aa0a3da2b8d62183fb750166a12e52bb"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/common/seq.d.ts",
+      "size": 88,
+      "sha256": "6858337936b90bd31f1674c43bedda2edbab2a488d04adc02512aef47c792fd0"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/common/seq.js",
+      "size": 484,
+      "sha256": "51fc0e8bfc63d1d9c7c66b0370a069bb33e0dad865080ff76802803597b9909a"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/common/string.d.ts",
+      "size": 83,
+      "sha256": "15cb3deecc635efb26133990f521f7f1cc95665d5db8d87e5056beaea564b0ce"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/common/string.js",
+      "size": 457,
+      "sha256": "51d0b3aafab2ffa4ad9d86656a3b92c4b4824d0a8806423882ea5f92a1bf8d11"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/core/bool.d.ts",
+      "size": 108,
+      "sha256": "10e79425c8cb25ab4039f10bd844fb147bace0bbc1ea50b14cd6684e0e54d8b8"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/core/bool.js",
+      "size": 635,
+      "sha256": "9fa696b1efc38cf8c73a398f30d9f9841658aa5afd0b7a6b0822947c3991ba7a"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/core/float.d.ts",
+      "size": 166,
+      "sha256": "68f5e28618d07e0cd09f3c016fc2b5c597d41730cf7a5bc165bb137ee5d239c5"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/core/float.js",
+      "size": 1510,
+      "sha256": "139e3964f0e626ad3741500faf51d855ff98eafa2d9e7523cac06260e4515382"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/core/int.d.ts",
+      "size": 160,
+      "sha256": "5b1d8c847722d2137a61465051289c85b42cb7fbcd16c4a2818ae21f4cca32dd"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/core/int.js",
+      "size": 1407,
+      "sha256": "f0e474254f6877d5dd23bb57017980931ab333a7eaa3d33872247a80d11f754d"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/core/schema.d.ts",
+      "size": 98,
+      "sha256": "4763b3c6a3bfc9864e5712ca1d4a5ac2817e9d05aef44a0a1556bb449bb2bd06"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/core/schema.js",
+      "size": 509,
+      "sha256": "481d7c64817b40090d519fb65bd83730dadd4c6baec1440b9bf85d29e52c046e"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/json-schema.d.ts",
+      "size": 1998,
+      "sha256": "c82708af4dcb3fb9dfacbadc6faf9cad4f2d07ffce12407f8cf9778af37bbefe"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/json/schema.d.ts",
+      "size": 118,
+      "sha256": "4cb584df88ebd02a7f14013b5d83a7cedd9b1551ad871a58c94dff44520fb1ea"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/json/schema.js",
+      "size": 1900,
+      "sha256": "9efdd848455f6e0621feb13f3eb762453cb02b09d5e04b6501163cfb26af27ed"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/Schema.d.ts",
+      "size": 787,
+      "sha256": "a820499a28a5fcdbf4baec05cc069362041d735520ab5a94c38cc44db7df614c"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/Schema.js",
+      "size": 1547,
+      "sha256": "d3b1bc956a766e2489c36114366f3b3f89762a257ae05ff6271ee3fc8c2a9bf5"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/tags.d.ts",
+      "size": 1423,
+      "sha256": "213e4f26ee5853e8ba314ecad3a73cd06ab244a0809749bb777cbc1619aa07d8"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/tags.js",
+      "size": 3239,
+      "sha256": "dba2f42d4dbe8cc8b13f662fd97d253da2da5567e71c47115305efede5a888f2"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/types.d.ts",
+      "size": 3763,
+      "sha256": "281744305ba2dcb2d80e2021fae211b1b07e5d85cfc8e36f4520325fcf698dbb"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/binary.d.ts",
+      "size": 83,
+      "sha256": "d67098dd1ebde01f58645901458c5f7b4fe6a32558e92c91db4883e74d1b5a4d"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/binary.js",
+      "size": 2800,
+      "sha256": "15d7b0b8516c8190b191ec9a0adaab16808d09751ef534d7829512944072011f"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/bool.d.ts",
+      "size": 174,
+      "sha256": "4ec1099a421a4519d614a09f4d88aebd4e2eae1f1840d7b6d06c648f1624e426"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/bool.js",
+      "size": 841,
+      "sha256": "80a0046224dac3437f22e3b27b0180e1aad82277ab2fee4769094c6d12d67b6f"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/float.d.ts",
+      "size": 166,
+      "sha256": "68f5e28618d07e0cd09f3c016fc2b5c597d41730cf7a5bc165bb137ee5d239c5"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/float.js",
+      "size": 1626,
+      "sha256": "a90c44db83152e4d902d46f667737dac90aa86b401abdefe89371ac3bd03abfe"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/int.d.ts",
+      "size": 200,
+      "sha256": "c2a157c5321741265c9e070abdb168bd62c960a8e42fe19b268a13f019e0866b"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/int.js",
+      "size": 2232,
+      "sha256": "5ff72b08fecc3a924d4a76658a304859db5edb4fadf8893ee837aa06bba60a52"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/merge.d.ts",
+      "size": 459,
+      "sha256": "d0f51295f868055927afc9c23e5077f17b0db247978becf7644612290b18cc45"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/merge.js",
+      "size": 2616,
+      "sha256": "9c85b5e026e4369a96f3f7b5bc6c05da102dfa2968950b17986201cfe0be542c"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/omap.d.ts",
+      "size": 936,
+      "sha256": "9c37dc73c97cd17686edc94cc534486509e479a1b8809ef783067b7dde5c6713"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/omap.js",
+      "size": 2581,
+      "sha256": "3174270cd59c0f0e3ffd73b3b44c4de679efd5c681325b7aac8e0935d547bee8"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/pairs.d.ts",
+      "size": 725,
+      "sha256": "e2e85e40eb6108d06a7c2116bb4fbaad323709f979c8135588619b63089efec9"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/pairs.js",
+      "size": 2854,
+      "sha256": "46ba76da72ad65a6202358c486c6a3084ab7c48a8eb5be60d241d9e198c5a9b5"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/schema.d.ts",
+      "size": 98,
+      "sha256": "4763b3c6a3bfc9864e5712ca1d4a5ac2817e9d05aef44a0a1556bb449bb2bd06"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/schema.js",
+      "size": 912,
+      "sha256": "a7320808484dc6d04817b33b2d09b65ead7ffc1c672ab54e068a80972b17702e"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/set.d.ts",
+      "size": 1259,
+      "sha256": "5fe2ef29b33889d3279d5bc92f8e554ffd32145a02f48d272d30fc1eea8b4c89"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/set.js",
+      "size": 3114,
+      "sha256": "e4553b0cbde79090884908f44bb3b4afd04935fc23656a1b87ec1af87f24427a"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/timestamp.d.ts",
+      "size": 194,
+      "sha256": "90e99573b3ab716e9203d32e8d9dd1fdb78c125128ffb8deed821c096885338e"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/schema/yaml-1.1/timestamp.js",
+      "size": 3775,
+      "sha256": "b157c946dc1b8854aadc4e7994b268ec8afe6d916721cb3580e0752c7d15a5f7"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/foldFlowLines.d.ts",
+      "size": 1273,
+      "sha256": "e27605c8932e75b14e742558a4c3101d9f4fdd32e7e9a056b2ca83f37f973945"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/foldFlowLines.js",
+      "size": 4885,
+      "sha256": "7819679e80222b80c564ea4a9cf3145fa4d5e28a6cfbac248283ac55b0249761"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringify.d.ts",
+      "size": 865,
+      "sha256": "0132f67b7f128d4a47324f48d0918ec73cf4220a5e9ea8bd92b115397911254f"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringify.js",
+      "size": 4534,
+      "sha256": "38efb5bc5553e98fee58c825a88131c59184368d8689e3e6f43c652a06e9c167"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyCollection.d.ts",
+      "size": 528,
+      "sha256": "7f03bfa106e6045d0ed9b1b3812df4c6edf70e231be92acb54c910530aefb7c4"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyCollection.js",
+      "size": 5718,
+      "sha256": "b55fd3b6e3f1346bbcd1fcdc48a59c089b7a4b0e6fac2b46846f7828f9488600"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyComment.d.ts",
+      "size": 419,
+      "sha256": "318c659afa92036e0c838821c40509e34506831f05acc9c2b182ccd39faa265f"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyComment.js",
+      "size": 801,
+      "sha256": "490bff57104b7cfdb1893f14528610bb4d0a63c29b314e122233cf308cf96662"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyDocument.d.ts",
+      "size": 260,
+      "sha256": "10eafb672440a5e93d378943b497a7dbd16ac5e63d843edec753d1fa3c3e8e20"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyDocument.js",
+      "size": 3104,
+      "sha256": "dd5ba1813a16b62955c466bce8d1c16254e90b36d688f863c508dc8fe38f2afe"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyNumber.d.ts",
+      "size": 147,
+      "sha256": "f0443725119ecde74b0d75c82555b1f95ee1c3cd371558e5528a83d1de8109de"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyNumber.js",
+      "size": 808,
+      "sha256": "26a1980d34a21a80704d356d475a0187a24ebcbeb37a2e3b149d4d791bb65598"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyPair.d.ts",
+      "size": 248,
+      "sha256": "c0629a169c48068fc384a22bde7e0c4ec35c34e7e6b19b83fba4c378b8fe05cc"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyPair.js",
+      "size": 5470,
+      "sha256": "bc03ae533d85bf9122e87c0a256c841ae7fbf063499bc3034d49fd9f7b200659"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyString.d.ts",
+      "size": 357,
+      "sha256": "7794810c4b3f03d2faa81189504b953a73eb80e5662a90e9030ea9a9a359a66f"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/stringify/stringifyString.js",
+      "size": 13345,
+      "sha256": "4113b71a9c4c087a197f71452794a6acb9929111f569c973ff4efe7caee8f777"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/test-events.d.ts",
+      "size": 96,
+      "sha256": "5e75986c9b907573b9ea4880e226f96dd189acc668cb24db0ac08651e6cf3068"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/test-events.js",
+      "size": 4274,
+      "sha256": "5ff5e7f170702d75d4bfd5ef24a35fc95dc2871680c0ae4d714137d4c2cde571"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/util.d.ts",
+      "size": 835,
+      "sha256": "b074516a691a30279f0fe6dff33cd76359c1daacf4ae024659e44a68756de602"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/util.js",
+      "size": 1008,
+      "sha256": "193b1d92fb7641d78f17a8f560cbe44dd7cdede2eb8935bacd4ca30df2f1a17a"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/visit.d.ts",
+      "size": 5048,
+      "sha256": "e39090ffe9c45c59082c3746e2aa2546dc53e3c5eeb4ad83f8210be7e2e58022"
+    },
+    {
+      "file": "package/node_modules/yaml/dist/visit.js",
+      "size": 9253,
+      "sha256": "a757e3b924af184b25e2386d1678b1fe341805a516ebf9bccee219b47aebd5e7"
+    },
+    {
+      "file": "package/node_modules/yaml/LICENSE",
+      "size": 738,
+      "sha256": "5bba27375d93e9119f76c1015f7672cf9ad5f70952296e0842fb2243d6376869"
+    },
+    {
+      "file": "package/node_modules/yaml/package.json",
+      "size": 3254,
+      "sha256": "1c6441703d8204a23ded0d37ddf57c3b69d821dc392f20852d1f605bb9b8861c"
+    },
+    {
+      "file": "package/node_modules/yaml/README.md",
+      "size": 6266,
+      "sha256": "c8aa393826fb1c55ae195399864e7f454a2c66c4d9491459545b26cac4b958e6"
+    },
+    {
+      "file": "package/node_modules/yaml/util.js",
+      "size": 80,
+      "sha256": "2f1db26f6cc426ef698210b592f40cec49be1b6c4b34e7f2d61904786242bd85"
+    },
+    {
+      "file": "package/NOTICE.md",
+      "size": 1144,
+      "sha256": "bc20a8fcaa3951002ef918af223dd46019c6de78ad4f548b2a8e7d6aaee3250f"
+    },
+    {
+      "file": "package/package.json",
+      "size": 8467,
+      "sha256": "57c66e1b4c9fdc49deb386277d8450714ee5ce3c9407929a47b02078c6b6eca6"
+    },
+    {
+      "file": "package/presets/redteam/agent.cordis.yml",
+      "size": 27298,
+      "sha256": "6925f61fea34ee88ed01890be12ec0a0a0c1b6cc7fe99a00f71eb116ed9d7258"
+    },
+    {
+      "file": "package/presets/redteam/anchor-gate.mjs",
+      "size": 7786,
+      "sha256": "96029e5c50fe713b189f62a65943d0206e2ca0f15e2e7a245f529eed11d49ab5"
+    },
+    {
+      "file": "package/presets/redteam/preset.yml",
+      "size": 217,
+      "sha256": "5ddbe01c1a87c3efc3bb11f00ca8ea50158ac5516e9a209a7ee5d0c3f1e34035"
+    },
+    {
+      "file": "package/presets/unrestricted/agent.cordis.yml",
+      "size": 15186,
+      "sha256": "3bdc34dbb16385d38f02877a70a9672afec6579017d7d3023cf84ff6d0029137"
+    },
+    {
+      "file": "package/presets/unrestricted/preset.yml",
+      "size": 169,
+      "sha256": "aea1207bfdd0157c88930f02ff255c63f9256f8676a443d1ef64150995e8d988"
+    },
+    {
+      "file": "package/README.md",
+      "size": 28668,
+      "sha256": "7740241563830f88032850d2912b059bea6b789b315f51605a2d9bac8ab3ddf9"
+    },
+    {
+      "file": "package/README.zh-CN.md",
+      "size": 28668,
+      "sha256": "7740241563830f88032850d2912b059bea6b789b315f51605a2d9bac8ab3ddf9"
+    },
+    {
+      "file": "package/screenshots.json",
+      "size": 231,
+      "sha256": "9e6600ec59cce473c540b62cc47c83bc6091346065405cd807ee066a9b92bf44"
+    },
+    {
+      "file": "package/scripts/alias-runtime-scenarios.mjs",
+      "size": 6508,
+      "sha256": "1c0ba6ffba8da8c00e156c7bf341ddb41e97eb3095456d53a4e84a18dad87492"
+    },
+    {
+      "file": "package/scripts/bootstrap-install.mjs",
+      "size": 27935,
+      "sha256": "ae55646e4b312f14284830d2be4bb46884df5c9537905ba9195e5657997e6b11"
+    },
+    {
+      "file": "package/scripts/build-client.mjs",
+      "size": 2817,
+      "sha256": "ad9f73f707d5aab21fdb95894f8d6d827f6b53d885790ff6fb7d067a4828a282"
+    },
+    {
+      "file": "package/scripts/build-market.mjs",
+      "size": 6061,
+      "sha256": "c1766dbeb276bd30efaa5937c08751dc30bae1d7e7f7a6ecfd3ed481ed022779"
+    },
+    {
+      "file": "package/scripts/check-alias-install-runtime.mjs",
+      "size": 3298,
+      "sha256": "65e9dcffd49bfa4c70b6568aee79032c14ef756c2636709cbe1af3bd1abe1a12"
+    },
+    {
+      "file": "package/scripts/check-architecture-runtime.mjs",
+      "size": 2476,
+      "sha256": "466d2a2ebca17be3d4d072237a204db884e29dee3e679db5fc592ceeb054189b"
+    },
+    {
+      "file": "package/scripts/check-audit-ownership.mjs",
+      "size": 3737,
+      "sha256": "9254fa5e3adc761b419ca917257b43912dd1804547d2e45e1c6613ceb4a36e1e"
+    },
+    {
+      "file": "package/scripts/check-bootstrap-download-runtime.mjs",
+      "size": 1807,
+      "sha256": "a6750003584bab39d3adbbecedcb7e1b707b62e776e645651c9d453a2c6e5465"
+    },
+    {
+      "file": "package/scripts/check-config-owner.mjs",
+      "size": 3244,
+      "sha256": "f73888a75a8c76073cb72224e71c39d511ce1d4b4d321f70097e014139026efb"
+    },
+    {
+      "file": "package/scripts/check-cordis-composition.mjs",
+      "size": 1906,
+      "sha256": "a94aebd777f59db417c07bc04a9cc351723215bb0ff28f71c5a93fa259b6d15b"
+    },
+    {
+      "file": "package/scripts/check-desktop-030.mjs",
+      "size": 6228,
+      "sha256": "4a80033c69e6078adafbb1096216e72ed94a3185a51ddab9c1c97d6aa2343bab"
+    },
+    {
+      "file": "package/scripts/check-desktop-entry-runtime.mjs",
+      "size": 4364,
+      "sha256": "279cfb50ce97eb12599bb9e17d407fc3f4db221c61204edd994a6042d04e6492"
+    },
+    {
+      "file": "package/scripts/check-desktop-pnpm.mjs",
+      "size": 6185,
+      "sha256": "8d279d97786ddb07e191aac4cd008ca4634bf8110f5b57c73650239ff1e424c8"
+    },
+    {
+      "file": "package/scripts/check-desktop-profile-update.mjs",
+      "size": 3655,
+      "sha256": "1cd1580ce6fe34c1885bfa12e5cb5bd421d61d8e80f4b11586bf81e72f66f639"
+    },
+    {
+      "file": "package/scripts/check-docs.mjs",
+      "size": 4368,
+      "sha256": "a728ef709001c91a54e51e6bcfcd964ca202d25105851828b1e16764d158360f"
+    },
+    {
+      "file": "package/scripts/check-electron-diagnostic-target.mjs",
+      "size": 9500,
+      "sha256": "fc16141cf2e6df30238c75213527141b5d997996bc4d7cd9e03920dc372e4519"
+    },
+    {
+      "file": "package/scripts/check-electron-selfcheck.mjs",
+      "size": 4405,
+      "sha256": "cb134a8535a5bfcd5a2264fdb390afe46f54d0d6dfdd2890346bda8f473bebf6"
+    },
+    {
+      "file": "package/scripts/check-evidence-tools-runtime.mjs",
+      "size": 4029,
+      "sha256": "70361d95d84e7abb2e56f8abc63491f452633e4a8fd9b5b57ad9a25791ab27c7"
+    },
+    {
+      "file": "package/scripts/check-extraction-runtime.mjs",
+      "size": 2146,
+      "sha256": "2e080832b984ec5256baacb7d67c4b8aaa0c1f5e225c5decef52f7b9ded85759"
+    },
+    {
+      "file": "package/scripts/check-fresh-session-030.mjs",
+      "size": 3560,
+      "sha256": "2e8e70e83d3d5d2d09fb50e04df6e03df0baf164da3b7afc79336654228f0850"
+    },
+    {
+      "file": "package/scripts/check-install-instructions-runtime.mjs",
+      "size": 9152,
+      "sha256": "cab6017cb9f0558fc40586ce49e88db09619ad8f80fe7eca848d2a65fca50b3f"
+    },
+    {
+      "file": "package/scripts/check-install-lifecycle-runtime.mjs",
+      "size": 3583,
+      "sha256": "cd985302ea68137f3caf576705348dd3540405da07f26c0943aae5addb54270f"
+    },
+    {
+      "file": "package/scripts/check-instance-diagnostics-runtime.mjs",
+      "size": 1908,
+      "sha256": "6517fd13067bf5ef2d6ebb4a96fcdc3d73b2185246eecb7999f8629cd3f5e9b6"
+    },
+    {
+      "file": "package/scripts/check-linked-install-runtime.mjs",
+      "size": 4695,
+      "sha256": "2969be5202ef776c5d3b6e866f34a29dedbf0163f024701286b9506f47683180"
+    },
+    {
+      "file": "package/scripts/check-linux-install-runtime.mjs",
+      "size": 4330,
+      "sha256": "c9989404d4f85ccf4f193b234caf92e7912ea7e7ca23fc8ba8c8e3e19d6e7ac9"
+    },
+    {
+      "file": "package/scripts/check-macos-handoff.mjs",
+      "size": 8064,
+      "sha256": "1ea5b7cf6f452fae44aa59411aec9e9d7050f723d47efc765b7e73a8bc3a50ec"
+    },
+    {
+      "file": "package/scripts/check-maintenance-runtime.mjs",
+      "size": 1396,
+      "sha256": "c8cdbc86f406221f3f6e56797be92664ae9d35f8031b413d3efeb4242c7a7eb2"
+    },
+    {
+      "file": "package/scripts/check-market-migration-runtime.mjs",
+      "size": 4978,
+      "sha256": "2092e589c9ddee061c8140cc65bf2649f21e59942dc7d11a61b983b278d076a3"
+    },
+    {
+      "file": "package/scripts/check-native-prompt-electron.mjs",
+      "size": 1714,
+      "sha256": "9f7f1843de312d0748e9f71ab6a67f40581412d05db7839ff21d13e4f49889b6"
+    },
+    {
+      "file": "package/scripts/check-native-prompt-integrity.mjs",
+      "size": 5670,
+      "sha256": "684191826d34ad7afef554a19a630fc51ba5a5f79c5cadd98f6e3fd73ce0cbdd"
+    },
+    {
+      "file": "package/scripts/check-native-skills-runtime.mjs",
+      "size": 2406,
+      "sha256": "d0a20b7e945ae22445c4947e85e09f7743c127ba8cbf69fc8aa0ed3e98c6e04c"
+    },
+    {
+      "file": "package/scripts/check-next-sidecars.mjs",
+      "size": 1817,
+      "sha256": "ceaa9581b7c5b2f23e346050b02120e15d1a77518ecbb8309f799ce809bd2069"
+    },
+    {
+      "file": "package/scripts/check-npm-alias-runtime.mjs",
+      "size": 888,
+      "sha256": "dc9b2787ec15cefe6ee8425b3e72bbd2104cdf2cbd63c826ecc8d10f590833cf"
+    },
+    {
+      "file": "package/scripts/check-npm-install-runtime.mjs",
+      "size": 3771,
+      "sha256": "818d398345de9f90090ed53099ed5109ace4e808d3194069664f8e283cfeae2d"
+    },
+    {
+      "file": "package/scripts/check-official-desktop-update.ps1",
+      "size": 6278,
+      "sha256": "7d4ee6ea15225a4ec1cb1ef6818a356b5e297b719315e5f89ee543231112888f"
+    },
+    {
+      "file": "package/scripts/check-offline-dependency-migration.mjs",
+      "size": 2773,
+      "sha256": "7dbbee13e61ced7d6b581ac962db0df297e814efeebd91ed7c1023505291c9cb"
+    },
+    {
+      "file": "package/scripts/check-preset-runtime.mjs",
+      "size": 4883,
+      "sha256": "769dd2351b3afbd9cfade0dc7d9ce33c334e4581e9e8a30eaf84a420b86fe827"
+    },
+    {
+      "file": "package/scripts/check-prompt-030.mjs",
+      "size": 4181,
+      "sha256": "438617a4bef0b2337a2811ac03045d62d052b33517d79449a5c40a6d77437c63"
+    },
+    {
+      "file": "package/scripts/check-rc5-desktop.ps1",
+      "size": 7269,
+      "sha256": "2efef6cd5d5762b183625a246b332d9f3d1947e1e7a9b1cd57bfd1bd942bd88d"
+    },
+    {
+      "file": "package/scripts/check-retired-permission-upgrade.mjs",
+      "size": 7454,
+      "sha256": "b52aede0af41244933c0858c4f94d89e72feafa4c35c08b5b9f66f7939c66063"
+    },
+    {
+      "file": "package/scripts/check-runtime-migration.mjs",
+      "size": 5219,
+      "sha256": "35175e36899974470211d3a7512a9fae5bc986db9d1f7f649a2e444a707d69af"
+    },
+    {
+      "file": "package/scripts/check-runtime-upgrade.mjs",
+      "size": 2778,
+      "sha256": "a4a3dea08e7c54918e56bad7d0153c0ea42ea1a68b221a9e4f02c2dfa7fa2c70"
+    },
+    {
+      "file": "package/scripts/check-same-path-upgrade.ps1",
+      "size": 10202,
+      "sha256": "c3d9c51b829aa45b0431a76c3d259802c7bed6a0c8fe7d0ef9d60a4224e5111f"
+    },
+    {
+      "file": "package/scripts/check-session-permissions.mjs",
+      "size": 3417,
+      "sha256": "83aef878651d459dcb90039fe4e9845902665b7a3d9502c088b85e16af0aea4a"
+    },
+    {
+      "file": "package/scripts/check-signed-sidecars.mjs",
+      "size": 5933,
+      "sha256": "7c52711ad3ecfdb30be467670c7bc1a8fc7288eaafe1cbd3d361bd09230b1285"
+    },
+    {
+      "file": "package/scripts/check-status-runtime.mjs",
+      "size": 3898,
+      "sha256": "2de1b7ff3a6d280008d7bce117c4dc3e12928a5499022b20030822c0d535e3a2"
+    },
+    {
+      "file": "package/scripts/check-update-channel-runtime.mjs",
+      "size": 1556,
+      "sha256": "126cc9b44cabe018192ebcb29f3d11e47677d7b6a035b5326d4ed7707327d5e2"
+    },
+    {
+      "file": "package/scripts/check-update-layout-runtime.mjs",
+      "size": 2284,
+      "sha256": "28470d9faba677b88f883383e9683af9e49ab433020dd64bed7025a1b4467c0f"
+    },
+    {
+      "file": "package/scripts/check-update-runtime.mjs",
+      "size": 1220,
+      "sha256": "e37e19c766178243022ff11c1a2843848be27ba7be844e52fd30a43700b76f25"
+    },
+    {
+      "file": "package/scripts/check-upgrade-280.mjs",
+      "size": 5979,
+      "sha256": "cdb0fab2e57dfd2b88c26b5ac699c55ca97f34896ba786403efeb9b862d89843"
+    },
+    {
+      "file": "package/scripts/check-web-owner-menu.mjs",
+      "size": 6499,
+      "sha256": "21ce6c84cd89a29ad0697caca0938670cf44cabe53b158ee91950358288fddc4"
+    },
+    {
+      "file": "package/scripts/check-windows-job-handoff.ps1",
+      "size": 7993,
+      "sha256": "e1cc8f1d3bf75f121dfc966a8a620ce160c76119c5d09ff0a4780a34a73520cc"
+    },
+    {
+      "file": "package/scripts/check-windows-repair.mjs",
+      "size": 6035,
+      "sha256": "1c9e39aaf93082237a97b91db076931175ab231567bf80bf6dc830239caf94e2"
+    },
+    {
+      "file": "package/scripts/drive-official-desktop-update.mjs",
+      "size": 3903,
+      "sha256": "d10f6e3d081dba1e9d8c76217f8c357fdb30c2718a65eb66fa566694b00cc153"
+    },
+    {
+      "file": "package/scripts/embed-default-prompt.mjs",
+      "size": 1086,
+      "sha256": "a59fe2228bb08ebd10007cac9cfb2dc68de0b5719611b25ad29ef1e0687a7ea1"
+    },
+    {
+      "file": "package/scripts/exec-proof.mjs",
+      "size": 1037,
+      "sha256": "907006949d01050a644824c0cd04cf3fd26f7b3adcc3a6056fd2ffbd511209fe"
+    },
+    {
+      "file": "package/scripts/export-engagement-report.mjs",
+      "size": 2283,
+      "sha256": "2a2cc3c41f047b028a678802cd4453a69cdedaf83046aa61f8cac9f13ebeccc8"
+    },
+    {
+      "file": "package/scripts/install-lifecycle-scenarios.mjs",
+      "size": 8304,
+      "sha256": "ae71d39b465f88ead9bd7841040b543810290170b807c3d9992104f356cf602e"
+    },
+    {
+      "file": "package/scripts/install.ps1",
+      "size": 4969,
+      "sha256": "7aec3a01ed04524d2497549601182390696710133b34becd344b2062a0f32281"
+    },
+    {
+      "file": "package/scripts/install.sh",
+      "size": 3569,
+      "sha256": "8dad81ac1cd96255fa64edb67d278d64abcd9f064495a99f417af9f2aac65ac3"
+    },
+    {
+      "file": "package/scripts/lib/check-install-examples.mjs",
+      "size": 2761,
+      "sha256": "a9f935a67f92f7a49c2c0e2e3a47290bbba4554e558325156058314aba1d69ab"
+    },
+    {
+      "file": "package/scripts/patch-client-dock.mjs",
+      "size": 24180,
+      "sha256": "4799f7d62c4884e3e054a1aa995b2b82a8e4e4302be557b4db91450916cef175"
+    },
+    {
+      "file": "package/scripts/prepare-install-cli-fixture.mjs",
+      "size": 1786,
+      "sha256": "a6c09463cbd90a5e31a8d42b8c958ca12b8052e8ab01f12dcc5c050167a37d7a"
+    },
+    {
+      "file": "package/scripts/redteam-setup.sh",
+      "size": 25046,
+      "sha256": "a35da25c76aadd9954615123bf8318e3624ad02d6d434ad0fc7ac6fb3beb4855"
+    },
+    {
+      "file": "package/scripts/refusal-report.mjs",
+      "size": 3708,
+      "sha256": "7c10c3b5106eeb8f0d9b349b553e87859d1dc8d9b0311a479ec62587c1eed706"
+    },
+    {
+      "file": "package/scripts/smoke.mjs",
+      "size": 5685,
+      "sha256": "54e97fa80412884032ffad6e1c45b29813462b52b3bc971d8f4fd190a7ddd1ad"
+    },
+    {
+      "file": "package/scripts/update-contributors.mjs",
+      "size": 4304,
+      "sha256": "7b3c7865451a424ee00d8117c62b234077a4562ce227d7f5efc585d1e07f723c"
+    },
+    {
+      "file": "package/scripts/verify-rollback-runtime.mjs",
+      "size": 5986,
+      "sha256": "b3756671e591eac814ccf92a55bc85f06f007750075991590c61065aa658bf6f"
+    },
+    {
+      "file": "package/skills/redteam/active-scan.md",
+      "size": 1742,
+      "sha256": "4bb9b9f0bb7c9e3f1d3f8921948f2f91a8d86609924ea3e723cef557d66464ca"
+    },
+    {
+      "file": "package/skills/redteam/asset-correlation.md",
+      "size": 518,
+      "sha256": "8b787c02956ba6083850eaae6b06801e527f259705992319c2affd93f8733d4d"
+    },
+    {
+      "file": "package/skills/redteam/browser-automation.md",
+      "size": 4393,
+      "sha256": "ac8ca27c0bbb74c3f21600db0e96231bd2343d738fc0776d23b45fd920f43f33"
+    },
+    {
+      "file": "package/skills/redteam/chisel-tunnel.md",
+      "size": 6075,
+      "sha256": "3f599ea7fbbda8f5154020131ee20d48a49b4c350da66ffda18fead6836d0b87"
+    },
+    {
+      "file": "package/skills/redteam/cn-proxy-pool.md",
+      "size": 4948,
+      "sha256": "0b1aaacd9086739409244213c219a05ecb4d3902057361daf3527a25e0531d0f"
+    },
+    {
+      "file": "package/skills/redteam/credential-attack.md",
+      "size": 8773,
+      "sha256": "bee9918024e89ae4474f18b97e658f686802b79ae7c36792659575aa9b16702f"
+    },
+    {
+      "file": "package/skills/redteam/dir-bruteforce.md",
+      "size": 6612,
+      "sha256": "54d2f7cf184cd7b196f3a08efc99c957998755087bb634fe0d9f8c82e19fc775"
+    },
+    {
+      "file": "package/skills/redteam/fofa-recon.md",
+      "size": 8028,
+      "sha256": "f22ff7fd2395aaefd321be5b692fa539d2d03a5f57ebe1d9e69c28116ee2a6ef"
+    },
+    {
+      "file": "package/skills/redteam/frp-tunnel.md",
+      "size": 6270,
+      "sha256": "e659acf4165064f50e5f100a459b611c053598139cf5d824f8b9cb7fee99c5f8"
+    },
+    {
+      "file": "package/skills/redteam/fscan-intranet.md",
+      "size": 9071,
+      "sha256": "0f1651c0738abb5514592f7fde2111c78d318e329b218046fdec657dc21eae03"
+    },
+    {
+      "file": "package/skills/redteam/gogo-intranet.md",
+      "size": 9799,
+      "sha256": "c15426381a994747f6c188d825ee6dea95413e9a5e050a0ae1dde15902a6f371"
+    },
+    {
+      "file": "package/skills/redteam/kimi-webbridge.md",
+      "size": 5803,
+      "sha256": "fd8ab994858fa53bfc8f2a01bf828bf7f172c2d71d8837b7e2d138d20194770c"
+    },
+    {
+      "file": "package/skills/redteam/lateral-movement.md",
+      "size": 7992,
+      "sha256": "a2ae528c0dd2469c3ab358cad9effe5625e55ac085bf0c283faddc510bcafd54"
+    },
+    {
+      "file": "package/skills/redteam/nuclei-scan.md",
+      "size": 6252,
+      "sha256": "c97d9f4f8005c57cbcab720d4db3d0257fb3e3464b1847f8deacdc3ce3dde9d3"
+    },
+    {
+      "file": "package/skills/redteam/passive-recon.md",
+      "size": 715,
+      "sha256": "7cd975daf73ab7cc917bc2a7a51afec5a15799e3de81b726f829d0a5b3f69c7f"
+    },
+    {
+      "file": "package/skills/redteam/recon-pipeline.md",
+      "size": 6079,
+      "sha256": "08cd65bed9a742a79a6af763d45da19ec0a66cd8682d9548048ec3ba735fb6e4"
+    },
+    {
+      "file": "package/skills/redteam/redteam-setup.md",
+      "size": 6729,
+      "sha256": "703283b7b9424bbffd2cedc6cf6f9f449722e0258e8923f70ffdeb05143552da"
+    },
+    {
+      "file": "package/skills/redteam/shell-handler.md",
+      "size": 7935,
+      "sha256": "84d0bfcdd48d478e06ec23ebe4b0f256eb3235ad6434da3f2aee6d403faee0ac"
+    },
+    {
+      "file": "package/skills/redteam/suo5-tunnel.md",
+      "size": 3262,
+      "sha256": "4e64b7fc3fdf6248313b7e1f590e943277e5d9a407e3c2dbe19da6c3fab30935"
+    },
+    {
+      "file": "package/skills/redteam/unauth-exploit.md",
+      "size": 9609,
+      "sha256": "81b11f2f1dcdea3146d99e7b4aa91e0728601253af41cd1eed6ac4049d28fcad"
+    },
+    {
+      "file": "package/skills/redteam/vps-reverse-shell.md",
+      "size": 9436,
+      "sha256": "b7708301a2463ae18532387476dbc474254d69ab2f1304d7af29c2f183919d47"
+    },
+    {
+      "file": "package/skills/redteam/web-fingerprint.md",
+      "size": 963,
+      "sha256": "eb6cdd44860b502c42f588cfb7505857e4088b1f0c8114f834ead0d313e2a815"
+    },
+    {
+      "file": "package/skills/redteam/webshell-toolkit.md",
+      "size": 6133,
+      "sha256": "72fd68be19fb5ef25efae532cc210d22f14633bc05edda23e252a5210cf393ac"
+    }
+  ],
+  "tarball": {
+    "file": "dsh-comx-community-1.8.10.tgz",
+    "size": 2313129,
+    "sha256": "172df4bb19f4c964fb777d5005b4865f9443699ababebc5138d05cec8fde029a"
+  }
+}

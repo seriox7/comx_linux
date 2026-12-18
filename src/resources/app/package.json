@@ -1,0 +1,10 @@
+{
+  "name": "comx",
+  "productName": "Comx",
+  "version": "1.0.0",
+  "description": "Comx-Deepseekharness 本地插件控制台（Ubuntu/Linux 移植版）",
+  "author": "Comx",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "electron/main.cjs"
+}

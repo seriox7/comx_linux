@@ -1,0 +1,23 @@
+#!/bin/sh
+# Comx B7 launcher for Ubuntu / Linux x64.
+# Electron's Chromium sandbox helper must be root-owned with the setuid bit.
+# Packages installed by the .deb satisfy this. Portable copies run without the
+# SUID sandbox (needed on Ubuntu 24.04 where unprivileged userns is restricted).
+SELF="$0"
+while [ -L "$SELF" ]; do
+  LINK="$(readlink "$SELF")"
+  case "$LINK" in
+    /*) SELF="$LINK" ;;
+    *) SELF="$(dirname "$SELF")/$LINK" ;;
+  esac
+done
+DIR="$(CDPATH= cd -P "$(dirname "$SELF")" && pwd)"
+ELECTRON="$DIR/comx-bin"
+if [ ! -x "$ELECTRON" ]; then
+  echo "Comx: comx-bin not found or not executable in $DIR" >&2
+  exit 1
+fi
+if [ -u "$DIR/chrome-sandbox" ] && [ "$(stat -c %u "$DIR/chrome-sandbox" 2>/dev/null)" = "0" ]; then
+  exec "$ELECTRON" "$@"
+fi
+exec "$ELECTRON" --no-sandbox "$@"

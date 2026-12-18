@@ -1,0 +1,10 @@
+{
+  "version": "33.4.11",
+  "platform": "linux-x64",
+  "filename": "electron-v33.4.11-linux-x64.zip",
+  "url": "https://github.com/electron/electron/releases/download/v33.4.11/electron-v33.4.11-linux-x64.zip",
+  "checksums_url": "https://github.com/electron/electron/releases/download/v33.4.11/SHASUMS256.txt",
+  "sha256": "212d431c7c916292311c797cd91f84467c5abd6e6983cf24b162efff64cee8a9",
+  "size": 106366319,
+  "source_date_epoch": 1735689600
+}

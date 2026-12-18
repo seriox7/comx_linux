@@ -1,0 +1,19 @@
+# Build outputs, caches, local state and secrets
+/vendor/
+/dist/
+/.cache/
+/test-results/
+/base/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+!.env.example
+
+# The plugin ships this audited dependency as part of its checksum manifest.
+!src/resources/Comx-Deepseekharness/package/node_modules/
+
+# Generated hook runtime logs are local data, never source.
+/src/resources/codex-armor/**/logs/

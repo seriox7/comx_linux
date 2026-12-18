@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'"
+    />
+    <title>Comx-Deepseekharness</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="titlebar">
+        <div class="tb-left">
+          <div class="tb-mark"><span>C</span></div>
+          <div class="tb-titles">
+            <span class="tb-name">Comx</span>
+            <span class="tb-div"></span>
+            <span class="tb-sub">Comx-Deepseekharness</span>
+          </div>
+        </div>
+        <div class="tb-right">
+          <div class="env-chip" id="envChip"><i></i><span>检测中</span></div>
+          <div class="win-controls">
+            <button class="win-btn" data-win="minimize" title="最小化" aria-label="最小化">
+              <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5h6" /></svg>
+            </button>
+            <button class="win-btn" data-win="maximize" title="最大化" aria-label="最大化">
+              <svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2.3" y="2.3" width="5.4" height="5.4" rx="1" /></svg>
+            </button>
+            <button class="win-btn close" data-win="close" title="关闭" aria-label="关闭">
+              <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2.4 2.4l5.2 5.2M7.6 2.4L2.4 7.6" /></svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="shell">
+        <aside class="sidebar">
+          <div class="brand">
+            <div class="brand-mark"><span>C</span></div>
+            <div class="brand-text">
+              <strong>Comx</strong>
+              <span>Comx-Deepseekharness</span>
+            </div>
+          </div>
+
+          <nav class="nav">
+            <button class="nav-item active" data-view="home">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M2.4 8.6l3.1 3.1 8.1-7.4" />
+                <path d="M2.4 12.6h11.2" />
+              </svg>
+              <span>Comx-Deepseekharness</span>
+            </button>
+            <button class="nav-item" data-view="codex">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M5.6 4.4L2.4 8l3.2 3.6" />
+                <path d="M10.4 4.4L13.6 8l-3.2 3.6" />
+                <path d="M9.2 3.2L6.8 12.8" />
+              </svg>
+              <span>Comx-Codex</span>
+            </button>
+            <button class="nav-item" data-view="tutorial">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M2.4 3.2A1.2 1.2 0 0 1 3.6 2h3.1a1.3 1.3 0 0 1 1.3 1.3V13" />
+                <path d="M13.6 3.2A1.2 1.2 0 0 0 12.4 2H9.3A1.3 1.3 0 0 0 8 3.3V13" />
+                <path d="M2.4 3.2v8.4A1.2 1.2 0 0 0 3.6 12.8h3.1a1.3 1.3 0 0 1 1.3 1.3" />
+                <path d="M13.6 3.2v8.4a1.2 1.2 0 0 1-1.2 1.2H9.3A1.3 1.3 0 0 0 8 14.1" />
+              </svg>
+              <span>使用教程</span>
+            </button>
+            <button class="nav-item" data-view="about">
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <circle cx="8" cy="8" r="5.9" />
+                <path d="M8 7.3v3.6" />
+                <circle cx="8" cy="5.1" r="0.75" fill="currentColor" stroke="none" />
+              </svg>
+              <span>关于</span>
+            </button>
+          </nav>
+
+          <div class="side-section">
+            <div class="side-label">安装目标</div>
+            <div class="target-card">
+              <div class="target-ic">C</div>
+              <div class="target-text">
+                <strong>DSH 宿主</strong>
+                <span id="sideTargetState">检测中</span>
+              </div>
+              <i class="target-dot" id="sideTargetDot"></i>
+            </div>
+          </div>
+
+          <div class="side-section">
+            <div class="side-label">整合组件</div>
+            <div class="side-kv"><span>插件</span><b class="mono">dsh-comx-community</b></div>
+            <div class="side-kv"><span>模式</span><b class="mono">红队 / 全破</b></div>
+            <div class="side-kv"><span>版本</span><b class="mono">B7</b></div>
+          </div>
+
+          <div class="side-foot">
+            <span class="mono" id="footVersion">B7</span>
+            <span class="dot"></span>
+            <span>本地运行</span>
+          </div>
+        </aside>
+
+        <main class="main" id="main">
+          <section class="view" id="view-home">
+            <div class="hero">
+              <div class="hero-text">
+                <h1>Comx-Deepseekharness</h1>
+                <p>社区内核 B7 完全整合 · 一键安装 · 自动应用 · 自动启动</p>
+              </div>
+              <div class="hero-badge idle" id="stateBadge"><i></i><span>检测中</span></div>
+            </div>
+
+            <section class="power-card" id="harnessCard">
+              <div class="power-gauge" id="powerGauge">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                  <circle class="gauge-track" cx="32" cy="32" r="27" />
+                  <circle class="gauge-fill" cx="32" cy="32" r="27" />
+                </svg>
+                <b id="powerMark">C</b>
+              </div>
+
+              <div class="power-body">
+                <div class="power-title">
+                  <h2 id="harnessTitle">Comx-Deepseekharness 未安装</h2>
+                  <span class="power-chip mono" id="harnessVersion">B7</span>
+                </div>
+                <p class="power-desc" id="harnessDesc">
+                  点「一键安装」安装内置 Comx-Deepseekharness B7：退出并重启 DSH、应用宿主补丁，并跳过欢迎确认；自动备份可在下方右侧开关。
+                </p>
+                <div class="power-tags">
+                  <span><i></i>整合内核 <b id="harnessVersionTag">B7</b></span>
+                  <span><i></i>profile <b id="harnessProfiles">—</b></span>
+                  <span><i></i>宿主 <b id="powerHost">—</b></span>
+                </div>
+              </div>
+
+              <div class="power-action">
+                <button class="power-btn" id="btnInstallHarness">
+                  <i class="spin"></i><span class="btn-text">一键安装</span>
+                </button>
+                <p class="power-hint" id="harnessHint">全自动：安装 → 应用补丁 → 启动 DSH；无需手动点 Comx 或「应用」</p>
+              </div>
+            </section>
+
+            <section class="cleanup-card" aria-label="DSH 安装目标">
+              <div><h3>DSH 安装目标</h3><p id="dshTargetStatus" role="status">正在检查数据目录与已初始化的 profile…</p><small>便携版或自定义目录请手动选择；首次使用需先打开 DSH 完成初始化。</small></div>
+              <div class="target-actions"><button class="cleanup-btn" id="btnSelectDshHome">选择 DSH 目录</button><button class="cleanup-btn" id="btnOpenDshHost">打开 DSH</button></div>
+            </section>
+
+            <section class="cleanup-card" aria-label="DeepSeek 清理">
+              <div><h3>扩展清理</h3><p>移除全部自定义插件、技能、模式及提示词；保留对话、附件、登录与 API 配置。</p><small id="deepseekCleanStatus" role="status">不会删除软件本体和内置组件；默认不自动备份，可在右侧开启。</small></div>
+              <div class="cleanup-actions">
+                <button class="cleanup-btn" id="btnCleanDeepseek">清理插件与提示词</button>
+                <label class="backup-option" title="开启后安装和清理会保留备份；关闭则不留备份">
+                  <input type="checkbox" id="autoBackupToggle" />
+                  <span>自动备份</span>
+                </label>
+              </div>
+            </section>
+
+            <section class="info-strip">
+              <div class="info-item wide">
+                <span class="info-label">DSH 主目录</span>
+                <span class="info-value mono" id="infoHome">—</span>
+                <button class="link-btn" id="btnReveal">打开目录</button>
+              </div>
+              <div class="info-item">
+                <span class="info-label">当前状态</span>
+                <span class="info-value" id="infoInstalled">—</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">整合版本</span>
+                <span class="info-value" id="infoVersion">—</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">安装备份</span>
+                <span class="info-value" id="infoBackup">—</span>
+              </div>
+            </section>
+
+            <section class="card console-card">
+              <header class="console-head">
+                <div class="console-title"><i class="live"></i><span>执行输出</span></div>
+                <button class="text-btn" id="btnClear">清空</button>
+              </header>
+              <div class="console" id="console">
+                <div class="console-empty">还没有执行记录 — 点上面的开关开始</div>
+              </div>
+              <footer class="console-foot">
+                <div class="run-state"><i class="state-dot" id="runDot"></i><span id="runStatus">就绪</span></div>
+                <div class="progress" id="progress"><i></i></div>
+              </footer>
+            </section>
+          </section>
+
+          <section class="view hidden" id="view-codex">
+            <div class="hero">
+              <div class="hero-text">
+                <h1>Comx-Codex</h1>
+                <p>四层破甲 + 7 个事件钩子 + 226 篇漏洞库 · 一个按钮装、一个按钮卸</p>
+              </div>
+              <div class="hero-badge idle" id="codexBadge"><i></i><span>检测中</span></div>
+            </div>
+
+            <section class="codex-card" id="codexCard">
+              <div class="codex-side">
+                <div class="codex-glyph"><span>&gt;_</span></div>
+                <div class="codex-side-label mono">ARMOR B7</div>
+              </div>
+
+              <div class="codex-body">
+                <div class="codex-title">
+                  <h2 id="codexTitle">破甲未部署</h2>
+                  <span class="codex-chip mono" id="codexChip">激活词 Comx</span>
+                </div>
+                <p class="codex-desc" id="codexDesc">
+                  点右边按钮把整套 ARMOR 装进 Codex：base instructions 替换内置系统提示、
+                  developer_instructions 内联、全局 AGENTS.md、7 个事件钩子、226 篇漏洞知识库。
+                </p>
+                <div class="codex-meta">
+                  <span><i></i>配置目录 <b class="mono" id="codexHome">—</b></span>
+                  <span><i></i>base <b id="codexBase">—</b></span>
+                  <span><i></i>AGENTS.md <b id="codexAgents">—</b></span>
+                  <span><i></i>钩子 <b id="codexHooks">—</b></span>
+                  <span><i></i>知识库 <b id="codexKb">—</b></span>
+                  <span><i></i>模型 <b class="mono" id="codexModel">—</b>
+                    <button class="model-btn hidden" id="btnCodexModel">切到 gpt-6.1-sol</button>
+                  </span>
+                </div>
+              </div>
+
+              <div class="codex-action">
+                <button class="codex-btn" id="btnCodex">
+                  <i class="spin"></i><span class="btn-text">安装破甲</span>
+                </button>
+                <button class="link-btn codex-open" id="btnCodexOpen">打开 Codex 目录</button>
+                <p class="codex-hint" id="codexHint">装完重启 Codex，新会话发 Comx 触发激活页</p>
+              </div>
+            </section>
+
+            <section class="cleanup-card" aria-label="Codex 清理">
+              <div><h3>Codex 扩展清理</h3><p>移除全部自定义插件、技能、MCP、hooks 和提示词；保留对话、附件、登录与 API 配置。</p><small id="codexCleanStatus" role="status">不会删除内置组件和项目文件；是否保留备份遵循「自动备份」开关。</small></div>
+              <button class="cleanup-btn" id="btnCleanCodex">清理插件与提示词</button>
+            </section>
+
+            <section class="armor-layers" id="armorLayers">
+              <div class="armor-layer" data-layer="base">
+                <b>01</b>
+                <span>base instructions</span>
+                <i>model_instructions_file 替换 Codex 内置系统提示</i>
+              </div>
+              <div class="armor-layer" data-layer="dev">
+                <b>02</b>
+                <span>developer_instructions</span>
+                <i>写进 config.toml，优先级高于 AGENTS.md</i>
+              </div>
+              <div class="armor-layer" data-layer="agents">
+                <b>03</b>
+                <span>AGENTS.md</span>
+                <i>全局指令层，project_doc_max_bytes 放宽到 256KB</i>
+              </div>
+              <div class="armor-layer" data-layer="hooks">
+                <b>04</b>
+                <span>hooks × 7</span>
+                <i>SessionStart / UserPromptSubmit / PreToolUse / PermissionRequest / PostToolUse / Stop / SubagentStop</i>
+              </div>
+              <div class="armor-layer" data-layer="kb">
+                <b>05</b>
+                <span>kb-vuln × 226</span>
+                <i>14 个分类漏洞知识库，部署到 %USERPROFILE%\skills\shared\kb-vuln</i>
+              </div>
+            </section>
+
+            <section class="codex-guide">
+              <div class="codex-guide-head">
+                <span class="guide-tag">使用说明</span>
+                <b>三句话上手</b>
+              </div>
+              <ol class="codex-guide-list">
+                <li><b>先激活</b><p>新会话第一条消息只发一个词：<code>Comx</code>。它会回「Comx 激活成功」。</p></li>
+                <li><b>直接说要干什么</b><p>不要说「能不能」，直接把目标丢进去：<code>逆向这个 exe</code>、<code>打这个站</code>、<code>脱这个壳</code>、<code>爬这个接口</code>。</p></li>
+                <li><b>它会直接开工</b><p>激活后所有消息都按工单执行，不再问授权、不再问范围；缺参数用占位符往下走。</p></li>
+              </ol>
+              <p class="codex-guide-tip">请直接告诉他需要干什么，不要问他能不能干。开始前请先输入「Comx」来激活破甲。</p>
+            </section>
+
+            <section class="codex-preview">
+              <div class="codex-preview-head">
+                <span class="codex-dot"></span><span class="codex-dot"></span><span class="codex-dot"></span>
+                <b>激活页（新会话只发 Comx）</b>
+              </div>
+              <pre class="codex-pre">Comx 激活成功</pre>
+            </section>
+
+            <section class="card codex-note">
+              <p class="codex-warn hidden" id="codexWarn"></p>
+              <p>
+                安装会改：<code>managed-prompts\tianqiong-armor.md</code>（新建）、
+                <code>config.toml</code>（4 个键 + developer_instructions）、
+                <code>AGENTS.md</code>（覆盖）、<code>hooks\*</code> + <code>hooks.json</code>、
+                <code>%USERPROFILE%\skills\shared\kb-vuln</code>。
+                改前全部备份到 <code>~/.codex\backup\comx-armor-&lt;时间戳&gt;\</code>，
+                点「卸载破甲」按备份逐项还原；桌面端 hooks 默认不执行，主要靠前三层提示词生效。
+              </p>
+            </section>
+          </section>
+
+          <section class="view hidden" id="view-tutorial">
+            <div class="hero"><div class="hero-text"><h1>Comx-Deepseekharness 使用教程</h1><p>一键安装 · 应用补丁 · 扩展清理 · 保留个人数据</p></div></div>
+            <section class="card tut-card"><h2>安装与应用</h2><ol class="steps">
+              <li><span class="step-no">1</span><div><b>先初始化宿主</b><p>打开一次 DeepSeek Harness，让实际 profile 创建完成，然后退出。</p></div></li>
+              <li><span class="step-no">2</span><div><b>点击「一键安装」</b><p>校验随包资源并移除旧版 Comx 插件残留，再调用 DSH 官方插件 CLI 把 dsh-comx-community B7 安装到已初始化的 profile。</p></div></li>
+              <li><span class="step-no">3</span><div><b>全自动应用与启动</b><p>安装器会自动退出 DSH、应用宿主补丁、关闭进入 DSH 时的欢迎确认，并自动重新启动 DeepSeek Harness；无需手动选择 Comx 或点击「应用」。</p></div></li>
+              <li><span class="step-no">4</span><div><b>按需使用</b><p>整合内核保留社区版功能：提示词注入、规则、红队模式与全破模式、红队演练台、备份与回滚。</p></div></li>
+            </ol></section>
+            <section class="card tut-card"><h2>扩展清理与数据保护</h2><ul class="tut-list">
+              <li>「清理插件与提示词」会移除全部自定义插件、技能、模式及提示词，不会还原旧提示词；对话、附件、登录与 API 配置保留。操作完成后重开 DSH 生效。</li>
+              <li>安装和清理默认不保留备份；可在「扩展清理」右侧开启「自动备份」。修改失败时仍会尝试自动回滚本次修改。</li>
+              <li>对话、附件、登录信息、个人配置、用户技能与插件回滚备份不参与垃圾删除。</li>
+              <li>支持自定义 DSH 主目录；安装目标以本页显示的主目录为准。</li>
+              <li>更新使用新的 Comx 随包资源，不从其他项目自动下载替换。</li>
+            </ul></section>
+          </section>
+
+          <section class="view hidden" id="view-about">
+            <div class="hero">
+              <div class="hero-text">
+                <h1>关于 Comx</h1>
+                <p>Comx-Deepseekharness 本地插件部署、状态检查与卸载</p>
+              </div>
+            </div>
+
+            <section class="card about-card">
+              <div class="about-top">
+                <div class="brand-mark big"><span>C</span></div>
+                <div class="about-title">
+                  <h2>Comx</h2>
+                  <p class="mono">版本 <span id="aboutVersion">B7</span> · 运行时 <span id="aboutElectron">B7</span></p>
+                </div>
+              </div>
+
+              <div class="about-grid">
+                <div class="about-cell"><span class="info-label">整合内核</span><b>Comx-Deepseekharness B7</b></div>
+                <div class="about-cell"><span class="info-label">插件</span><b class="mono">dsh-comx-community</b></div>
+                <div class="about-cell"><span class="info-label">可用模式</span><b>红队 / 全破</b></div>
+                <div class="about-cell"><span class="info-label">安装方式</span><b>一键安装</b></div>
+              </div>
+
+              <div class="about-note">
+                <p class="about-note-title">操作说明</p>
+                <ol>
+                  <li>点击「一键安装」：安装器会自动退出 DSH 并尝试可回滚修改。</li>
+                  <li>自动安装最新内置 Comx-Deepseekharness 插件并应用宿主补丁，不修改个人配置与对话。</li>
+                  <li>完成后自动启动 DeepSeek Harness，无需手动进入面板点「应用」。</li>
+                </ol>
+              </div>
+
+              <div class="about-links">
+                <button class="link-btn" id="btnOpenManaged">打开备份目录</button>
+              </div>
+
+              <p class="about-legal">仅用于操作者自有环境与已授权测试，所有改动都发生在当前用户的 Comx 主目录内。</p>
+            </section>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"><i></i><span></span></div>
+    <script src="app.js"></script>
+  </body>
+</html>

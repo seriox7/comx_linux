@@ -1,0 +1,50 @@
+--- a/resources/app/renderer/index.html
++++ b/resources/app/renderer/index.html
+@@ -62,14 +62,6 @@
+               </svg>
+               <span>Comx-Codex</span>
+             </button>
+-            <button class="nav-item" id="navRelay" type="button" title="用浏览器打开 https://api.comx.lat/" aria-label="打开中转站 api.comx.lat">
+-              <svg viewBox="0 0 16 16" aria-hidden="true">
+-                <circle cx="8" cy="8" r="5.9" />
+-                <path d="M2.1 8h11.8" />
+-                <path d="M8 2.1c1.7 1.6 2.6 3.6 2.6 5.9s-.9 4.3-2.6 5.9c-1.7-1.6-2.6-3.6-2.6-5.9S6.3 3.7 8 2.1z" />
+-              </svg>
+-              <span>超性价比中转</span>
+-            </button>
+             <button class="nav-item" data-view="tutorial">
+               <svg viewBox="0 0 16 16" aria-hidden="true">
+                 <path d="M2.4 3.2A1.2 1.2 0 0 1 3.6 2h3.1a1.3 1.3 0 0 1 1.3 1.3V13" />
+--- a/resources/app/renderer/app.js
++++ b/resources/app/renderer/app.js
+@@ -19,7 +19,6 @@
+   btnClear: $("btnClear"),
+   btnReveal: $("btnReveal"),
+   btnOpenManaged: $("btnOpenManaged"),
+-  navRelay: $("navRelay"),
+   aboutElectron: $("aboutElectron"),
+   aboutVersion: $("aboutVersion"),
+   footVersion: $("footVersion"),
+@@ -476,22 +475,6 @@
+     item.addEventListener("click", () => view(item.dataset.view));
+   });
+ 
+-  if (dom.navRelay) {
+-    dom.navRelay.addEventListener("click", async () => {
+-      if (dom.navRelay.disabled) return;
+-      dom.navRelay.disabled = true;
+-      try {
+-        const result = await window.comx.openRelay();
+-        if (!result || !result.ok) throw new Error(result && result.error || "未收到打开结果");
+-        toast("已请求浏览器打开 api.comx.lat");
+-      } catch (error) {
+-        toast("打开中转站失败：" + (error && error.message || error), true);
+-      } finally {
+-        dom.navRelay.disabled = false;
+-      }
+-    });
+-  }
+-
+   document.querySelectorAll(".faq-item").forEach((item) => {
+     const question = item.querySelector(".faq-q");
+     if (!question) return;

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Comx B7
+Name[zh_CN]=Comx B7
+Comment=Comx-Deepseekharness control panel (Ubuntu/Linux port)
+Comment[zh_CN]=Comx-Deepseekharness 本地插件控制台（Ubuntu 移植版）
+Exec=/opt/comx-b7/comx %U
+Icon=/opt/comx-b7/resources/icon.png
+Terminal=false
+Categories=Development;Utility;
+StartupNotify=true
+StartupWMClass=Comx
