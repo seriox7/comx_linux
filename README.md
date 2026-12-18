@@ -3,6 +3,11 @@
 面向 Ubuntu / Linux amd64 的非官方桌面适配版本。当前打包版本：**1.0.0-2**。
 修复 deb 缺少父目录条目的打包问题。
 
+## Windows 版与原作者
+
+Windows 版请前往 QQ 群 **970972512** 获取，原作者 **Rain** 也在该群。
+本仓库提供 Ubuntu / Linux 适配版。
+
 ## 构建依赖
 
 需要 Linux、Python 3.10+ 和 `dpkg-deb`（xz 压缩支持）；不需要系统 Node 或基础 Comx deb。
