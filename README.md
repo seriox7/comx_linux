@@ -1,5 +1,7 @@
 # Ubuntu / Linux 桌面适配版
 
+**简体中文** | [English](README.en.md)
+
 面向 Ubuntu / Linux amd64 的非官方桌面适配版本。当前打包版本：**1.0.0-2**。
 修复 deb 缺少父目录条目的打包问题。
 
