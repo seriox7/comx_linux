@@ -5,7 +5,7 @@
 
 ## 功能与适配目标
 
-用于 **DSH NEXT「1214」版的本地破甲适配与管理**，提供 Ubuntu / Linux amd64 桌面控制台。
+用于 **DSH NEXT「deepseek1214」破甲适配与管理**，提供 Ubuntu / Linux amd64 桌面控制台。
 
 - 部署随包插件，并应用、管理本地 DSH 宿主补丁。
 - 检测 DSH 宿主与 profile，选择实际数据目录并查看运行状态。
@@ -18,6 +18,87 @@
 
 Windows 版请前往 QQ 群 **970972512** 获取，原作者 **Rain** 也在该群。
 本仓库提供 Ubuntu / Linux 适配版。
+
+## 使用说明
+
+### 1. 准备 DSH NEXT
+
+仅支持 **Linux x86_64 / amd64**，不支持 ARM64。
+先从 [DSH Desktop / NEXT 官方项目](https://github.com/anywhere-labs/dsh-desktop) 获取并安装 DSH NEXT，
+至少启动一次，完成数据目录及 profile 初始化，然后退出 DSH NEXT。
+
+默认数据目录为 `~/.dsh`；如果在 DSH NEXT 中选择了其他目录，后续应使用同一个目录。
+本项目指定的功能目标为 DSH NEXT 中的 `deepseek1214`；完整插件和破甲流程尚未专项验证，详见下方验证范围。
+
+### 2. 安装本项目
+
+安装包发布后，从本仓库 [Releases](https://github.com/seriox7/comx_linux/releases) 下载
+`comx-b7_1.0.0-2_amd64.deb` 和对应的 `SHA256SUMS.txt`，放在同一目录。
+如果 Releases 尚无安装包，可按下方「构建依赖」章节自行构建。
+
+在安装包所在目录打开终端，执行：
+
+```bash
+# 核对安装包，输出 OK 后再安装
+sha256sum -c SHA256SUMS.txt
+sudo apt install ./comx-b7_1.0.0-2_amd64.deb
+```
+
+### 3. 启动并确认目录
+
+```bash
+comx
+```
+
+首次打开后，确认 DSH 主目录和已初始化的 profile 正确：
+
+- 如果提示未找到宿主，点击 **「打开 DSH」**，选择实际的 `dsh-desktop-next` 可执行文件。
+  deb 安装的常见位置为 `/opt/DSH NEXT/dsh-desktop-next`。
+- 如果没有识别到 profile，点击 **「选择 DSH 目录」**，选择包含 `profiles` 的实际数据目录，通常为 `~/.dsh`。
+- 操作前建议开启界面中的 **「自动备份」**。
+
+也可以在启动时指定宿主：
+
+```bash
+DSH_APP="/opt/DSH NEXT/dsh-desktop-next" comx
+```
+
+### 4. 安装插件并查看结果
+
+确认宿主、数据目录和 profile 后，点击主界面的 **「一键安装」**，查看下方控制台日志。
+该操作会部署随包插件、尝试应用宿主补丁，并重启 DSH；运行中的 DSH 可能因此退出。
+操作完成前请不要重复点击安装按钮。
+
+如果系统安装目录不可写，程序会在 `~/.local/share/comx-b7/dsh-desktop/next/` 创建用户级副本。
+使用了副本时，后续通过本项目的 **「打开 DSH」** 启动它；系统菜单中的原图标可能仍启动原安装。
+安装成功与否以完整控制台日志为准，失败时保留日志及备份，便于排查。
+
+### 5. 常见问题与卸载
+
+启动没有窗口时，在终端收集启动日志：
+
+```bash
+COMX_BOOTLOG=/tmp/comx-boot.log comx
+cat /tmp/comx-boot.log
+```
+
+若提示 `comx: command not found`，检查安装是否成功：
+
+```bash
+dpkg-query -W comx-b7
+```
+
+**「清理插件与提示词」会清理全部自定义插件、技能、模式与提示词，并不只针对本项目。**
+请先确认清理范围和备份状态。
+
+卸载管理台：
+
+```bash
+sudo apt remove comx-b7
+```
+
+卸载管理台不会自动撤销已应用的 DSH 宿主补丁，也不会自动清除用户配置。
+需要还原宿主时，应先根据插件说明、安装日志及备份执行恢复，再卸载管理台。
 
 ## 构建依赖
 
