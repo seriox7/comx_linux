@@ -185,9 +185,15 @@ applying DSH host patches, or activating ARMOR. Those optional operations were n
 
 ## Attribution and permission
 
-According to the project maintainer, the original publisher has permitted modification and redistribution of the console and Codex ARMOR.
-The maintainer retains the permission correspondence privately. This does not relicense the entire project under MIT.
-Third-party components retain their own licenses and attribution requirements. See [LICENSE-REVIEW.md](LICENSE-REVIEW.md).
+The original project author is **Rain**. The Windows version and author contact are available through **QQ group 970972512**.
+According to this repository's maintainer, Rain has permitted this maintainer to publish the Ubuntu/Linux adaptation's
+source and installers, including the Comx console and Codex ARMOR. The correspondence is retained privately.
+
+**There is no project-wide MIT license.** The reported publication permission does not automatically grant a uniform
+open-source license to third parties. Each component retains its own copyright, license, and attribution:
+`smol-toml` uses BSD-3-Clause, `yaml` uses ISC, and the bundled community plugin retains its MIT license and upstream notices.
+
+See the [license and permission notice](LICENSE), [attribution notice](NOTICE.md), and [component license review](LICENSE-REVIEW.md).
 
 This is not an official DeepSeek product. Optional deployment operations modify relevant local configuration and host files.
 Read the application instructions and upstream documentation before using those operations.

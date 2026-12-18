@@ -1,0 +1,54 @@
+License and permission notice / 许可及授权说明
+
+This repository contains components with different licensing terms. It is not
+licensed as a whole under MIT or any other single open-source license.
+本仓库包含适用不同条款的组件，不整体采用 MIT 或其他单一开源许可证。
+
+1. Comx console and Codex ARMOR / 控制台与 Codex ARMOR
+
+According to the repository maintainer, original author Rain has permitted this
+maintainer to publish the Ubuntu/Linux adaptation's source and installation
+packages, including the Comx console and Codex ARMOR. The maintainer retains
+the permission correspondence privately.
+据仓库维护者确认，原作者 Rain 已同意由本维护者发布 Ubuntu/Linux 适配版的
+源码及安装包，范围包括 Comx 控制台与 Codex ARMOR。授权沟通记录由维护者
+私下保留，不随仓库公开。
+
+This notice records that permission. It does not transfer copyright, relicense
+these components under MIT, or grant additional sublicensing, modification, or
+redistribution rights to third parties. For further uses of material without a
+separate license, confirm the applicable permission with the rights holder.
+本说明记录上述许可，不转移版权，不将这些组件改为 MIT，也不替原权利人向
+第三方授予额外的再许可、修改或再分发权利。对没有单独许可证的内容，如需
+进一步使用，请向相关权利人确认适用的许可范围。
+
+The original UNLICENSED / private package metadata has been retained. Do not
+interpret it as the public-domain "Unlicense" or as a new open-source license.
+保留原包中的 UNLICENSED / private 元数据；它不等同于公共领域的 Unlicense，
+也不构成本项目新增的开源许可。
+
+Original author and Windows distribution contact / 原作者及 Windows 版渠道：
+Rain — QQ group / QQ 群 970972512.
+
+2. Third-party components / 第三方组件
+
+Each third-party component remains under its own accompanying license and
+notices. The permission described above does not replace those terms.
+各第三方组件继续适用随附的许可证和声明；上述许可不替代第三方条款。
+
+- dsh-comx-community: MIT. Preserve its LICENSE, NOTICE.md, CONTRIBUTORS.md,
+  and the applicable upstream notices under docs/.
+- smol-toml: BSD-3-Clause. Preserve its LICENSE and copyright notice.
+- yaml: ISC. Preserve LICENSE for both bundled copies.
+- Electron: its accompanying LICENSE applies to the runtime. Chromium and
+  other bundled dependencies retain their notices in LICENSES.chromium.html.
+
+See LICENSE-REVIEW.md for exact repository paths and NOTICE.md for attribution.
+详细路径见 LICENSE-REVIEW.md；作者及来源说明见 NOTICE.md。
+
+3. Scope / 范围
+
+This is an unofficial adaptation and is not endorsed by DeepSeek. No new
+project-wide license or promise of compatibility is created by this notice.
+本项目为非官方适配，不代表 DeepSeek 官方背书。本说明不新增统一项目许可，
+也不构成兼容性承诺。

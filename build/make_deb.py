@@ -42,9 +42,9 @@ def build(output, runtime_input=None):
         shutil.copyfile(ROOT / 'linux/comx-b7.desktop', stage / 'usr/share/applications/comx-b7.desktop')
         shutil.copyfile(app / 'resources/icon.png', stage / 'usr/share/icons/hicolor/256x256/apps/comx-b7.png')
         docs = stage / 'usr/share/doc/comx-b7'
-        for name in ['README.md', 'LICENSE-REVIEW.md']:
+        for name in ['README.md', 'README.en.md', 'LICENSE', 'NOTICE.md', 'LICENSE-REVIEW.md']:
             shutil.copyfile(ROOT / name, docs / name)
-        (docs / 'copyright').write_text('Comx B7 Ubuntu adaptation: distributed with author permission; see LICENSE-REVIEW.md.\nElectron and third-party notices remain in /opt/comx-b7/LICENSE, LICENSES.chromium.html and resources.\n')
+        (docs / 'copyright').write_text('Unofficial Ubuntu/Linux adaptation: the maintainer reports publication permission from original author Rain for the console and Codex ARMOR.\nSee LICENSE, NOTICE.md and LICENSE-REVIEW.md in /usr/share/doc/comx-b7; no project-wide MIT license is granted.\nElectron and third-party notices remain in /opt/comx-b7/LICENSE, LICENSES.chromium.html and resources.\n')
         files = sorted(p for p in stage.rglob('*') if p.is_file() and not p.is_symlink() and 'DEBIAN' not in p.relative_to(stage).parts)
         # Debian installed-size accounting uses per-file 1 KiB rounding.
         kb = sum((p.stat().st_size + 1023) // 1024 for p in files)

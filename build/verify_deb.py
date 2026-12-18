@@ -65,6 +65,9 @@ def verify(deb, manifest):
     for name, data in contents.items():
         require(hashlib.md5(data).hexdigest() == md5[name], 'Per-file MD5 mismatch: '+name)
     print('PASS: all %d regular files verified against md5sums' % len(md5))
+    for name in ['README.md', 'README.en.md', 'LICENSE', 'NOTICE.md', 'LICENSE-REVIEW.md']:
+        require(contents.get('usr/share/doc/comx-b7/'+name) == (ROOT/name).read_bytes(), 'Missing/outdated distribution notice: '+name)
+    print('PASS: bilingual documentation and project permission/attribution notices included')
     sources = {p.relative_to(ROOT/'src/resources').as_posix(): p for p in (ROOT/'src/resources').rglob('*') if p.is_file()}
     packaged = {name.removeprefix('opt/comx-b7/resources/'): data for name, data in contents.items() if name.startswith('opt/comx-b7/resources/')}
     require(set(packaged) == set(sources), 'Resources file coverage differs from source')
