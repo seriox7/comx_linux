@@ -1,7 +1,7 @@
-# Comx B7 Ubuntu 适配版
+# Ubuntu / Linux 桌面适配版
 
-Comx B7 的非官方 Ubuntu/Linux amd64 适配。当前打包版本：**1.0.0-2**。
-去除了界面中的中转站广告入口，并修复原 deb 缺少父目录条目的问题。
+面向 Ubuntu / Linux amd64 的非官方桌面适配版本。当前打包版本：**1.0.0-2**。
+修复 deb 缺少父目录条目的打包问题。
 
 ## 构建依赖
 
@@ -49,7 +49,7 @@ sudo apt remove comx-b7
 - `src/resources/`：应用源码和随包资源、第三方许可证。
 - `linux/`：启动器、desktop 条目和便携安装脚本。
 - `build/`：公开运行时依赖锁、下载/构建/校验脚本。
-- `patches/`：去广告修改记录。
+- `patches/`：界面调整补丁。
 - `dist/`：生成的 deb 和 SHA256SUMS，上传到 GitHub Release，不提交 Git。
 - `test-results/`：本机验证记录及截图，不提交 Git。
 
