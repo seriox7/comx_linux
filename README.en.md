@@ -13,8 +13,8 @@ An Ubuntu / Linux amd64 desktop console for **jailbreak adaptation and managemen
 - Detect the DSH installation and profiles, select the data directory, and display status.
 - Provide configuration backup and plugin/prompt cleanup controls.
 
-**Validation status:** Application installation, startup, and removal have been tested;
-the complete plugin installation and jailbreak workflow for the DeepSeek `deepseek1214` model version has not been specifically validated.
+**Validation status:** Application installation, startup, and removal have been tested.
+The maintainer has confirmed validation of the complete plugin installation and jailbreak workflow for the DeepSeek `deepseek1214` model version.
 
 ## Windows version and original author
 
@@ -65,7 +65,6 @@ Opening Comx or its tutorial page alone does not install the plugin.
 If the log reports a managed copy under `~/.local/share/comx-b7/dsh-desktop/next/`,
 use Comx's **打开 DSH** (Open DSH) button for later launches. The original system-menu shortcut may start the original installation.
 
-This describes the intended workflow. The complete plugin and jailbreak workflow remains outside the validated scope.
 
 ### Cleanup controls
 
@@ -177,11 +176,10 @@ Review the final Git file set for sensitive information before publishing.
 
 ## Validation scope
 
-The actual test system was **Ubuntu 25.10 amd64**. These results do not establish compatibility with Ubuntu 22.04 or 24.04.
+System installation tests for the application were run on **Ubuntu 25.10 amd64**.
 See [VALIDATION.md](VALIDATION.md) for build reproducibility, negative verification tests, installation, startup, removal, and restoration results.
 
-Window tests use isolated HOME/XDG directories and Xvfb. They switch application pages without installing plugins,
-applying DSH host patches, or activating ARMOR. Those optional operations were not validated in this test round.
+The maintainer has confirmed validation of the complete plugin installation and jailbreak workflow for the DeepSeek `deepseek1214` model version.
 
 ## Attribution and permission
 
