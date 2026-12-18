@@ -7,14 +7,14 @@ This version fixes missing parent directory entries in the original Debian packa
 
 ## Features and target
 
-A local desktop console for **DSH NEXT with the `deepseek1214` target**, intended for jailbreak adaptation and management.
+An Ubuntu / Linux amd64 desktop console for **jailbreak adaptation and management of the DeepSeek `deepseek1214` model version in DSH NEXT**. `1214` refers to the DeepSeek model version, not the DSH NEXT application version.
 
 - Deploy the bundled plugin and apply local DSH host patches.
 - Detect the DSH installation and profiles, select the data directory, and display status.
 - Provide configuration backup and plugin/prompt cleanup controls.
 
-The target name is supplied by the project maintainer. Application installation, startup, and removal have been tested;
-the complete plugin installation and jailbreak workflow for this target has not been specifically validated.
+**Validation status:** Application installation, startup, and removal have been tested;
+the complete plugin installation and jailbreak workflow for the DeepSeek `deepseek1214` model version has not been specifically validated.
 
 ## Windows version and original author
 
@@ -59,7 +59,7 @@ an open window alone does not confirm that plugin installation succeeded.
 ### 4. Continue in DSH NEXT
 
 After installation succeeds, use the DSH NEXT instance started by the installer.
-Configure your model service, select the intended `deepseek1214` target, and start a conversation there.
+Configure your model service, select the DeepSeek `deepseek1214` model version, and start a conversation there.
 Opening Comx or its tutorial page alone does not install the plugin.
 
 If the log reports a managed copy under `~/.local/share/comx-b7/dsh-desktop/next/`,
